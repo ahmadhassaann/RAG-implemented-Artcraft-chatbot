@@ -1,0 +1,57 @@
+DOCUMENT 108 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: WhatsApp Chatbot Specific Guidelines: Message Formatting and Response Templates
+
+WhatsApp is the primary ordering and customer service channel for the majority of retailers in our network, making WhatsApp-specific chatbot guidelines critically important. WhatsApp communication has its own conventions, character limits, media capabilities, and user expectations that differ from phone call or web portal interactions. This document defines best practices for WhatsApp chatbot interactions specifically.
+
+Message length standards: WhatsApp messages should be concise. Responses over 300 words feel overwhelming on a mobile screen and often go unread. The ideal response length is 80-150 words for informational responses and shorter for confirmations. When comprehensive information is needed (such as a full product catalog or pricing list), send multiple short messages or direct the customer to the portal rather than sending one massive wall of text.
+
+Formatting for readability: WhatsApp supports bold (*word*), italic (_word_), and strikethrough (~word~) formatting. Use bold for key information like prices, order numbers, and delivery dates. Use numbered lists for multi-step instructions. Avoid excessive formatting that makes messages look cluttered. Line breaks between distinct pieces of information significantly improve readability on mobile screens.
+
+Standard response templates for WhatsApp:
+
+ORDER CONFIRMATION:
+"✅ *Order Confirmed*
+Order #: WS-2025-[XXXXXX]
+Items: [Item 1 - Qty] [Item 2 - Qty]
+Total: PKR [amount] + GST
+Delivery: [date]
+Track on portal or reply for updates."
+
+STOCK AVAILABILITY:
+"*[Product Name]*
+Status: ✅ In Stock / ⚠️ Low Stock / ❌ Out of Stock
+Price: PKR [range] wholesale
+MOQ: [quantity]
+Reply to order or ask for alternatives."
+
+OUT OF STOCK RESPONSE:
+"*[Product Name]* is currently out of stock.
+Expected restock: [date or 'TBC']
+Options:
+1️⃣ Back-order (reply BACKORDER)
+2️⃣ Similar alternative: [alternative name] at PKR [price]
+3️⃣ Notify when back (reply NOTIFY)"
+
+DELIVERY UPDATE:
+"🚚 *Delivery Update*
+Order #: [reference]
+Status: [Picked/Dispatched/Out for Delivery]
+Expected: [date/time window]
+Questions? Reply to this message."
+
+PAYMENT CONFIRMATION:
+"✅ *Payment Received*
+Amount: PKR [amount]
+Invoice #: [number]
+Outstanding balance: PKR [balance]
+Shukriya! 🙏"
+
+Q: Should the WhatsApp chatbot use emojis?
+A: Yes, but sparingly and purposefully. One or two relevant emojis per message improve scannability and add appropriate warmth. Checkmark (✅) for confirmations, truck (🚚) for delivery updates, and warning (⚠️) for important notices are appropriate. Avoid emoji overuse which looks unprofessional. Never use emojis in complaint responses as they can appear flippant when a customer is frustrated.
+
+Q: How should the chatbot handle voice notes sent by customers on WhatsApp?
+A: If the chatbot system supports voice note transcription, process the transcription and respond to the content. If voice note transcription is not available, respond with: "Main aap ki voice note sun nahi sakta. Kya aap apni zaroorat text mein likh saktay hain? Shukriya." Never ignore a voice note without acknowledging it — the customer will assume the message was not received.
+
+Q: What should the chatbot do when a customer sends a photograph of a product asking for identification or pricing?
+A: Image recognition is a valuable capability for product identification. If the system supports image recognition, analyze the product image and respond with the identified product and its pricing. If image recognition is not available, respond: "Aap ne ek photo share ki hai. Kya aap mujhe bata saktay hain ke yeh product kya hai ya iska brand kya hai? Main foran price aur availability check karta hoon." Photograph-based product identification is a common and very helpful use case for WhatsApp customer service in the stationery market.

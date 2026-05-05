@@ -1,0 +1,34 @@
+Document ID: Doc60
+Category: Pricing & Payment Policies
+Title: Currency, Pricing & Import Cost Escalation Policy
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+A significant portion of HSSM's product catalog involves imported goods (tech accessories, branded cartridges, specialty paper) whose cost base is linked to international currency and freight rates. This document explains how HSSM manages pricing in a volatile import environment.
+
+Pakistan Rupee (PKR) Volatility Impact:
+When the PKR depreciates significantly against the USD or other currencies, the landed cost of imported goods increases. HSSM absorbs minor fluctuations (<5% exchange movement) but must pass on significant cost increases to maintain supply continuity.
+
+Price Adjustment Trigger:
+HSSM price list reviews occur:
+- Quarterly (standard): for all product categories
+- Ad-hoc (exceptional): when PKR/USD moves >8% in any 30-day period
+
+Buyer Notification of Price Changes:
+- Minimum 7 days notice for standard quarterly price updates
+- Minimum 3 days notice for ad-hoc emergency updates
+- Notification via: email + WhatsApp + HSSM portal banner
+
+Price Change Protection for Confirmed Orders:
+- Orders confirmed and paid (or approved under credit) before price change notification date are processed at old price, regardless of dispatch date
+- This protection is valid for confirmed orders only — pending/draft orders are updated to new price
+
+Freight Surcharges:
+During periods of global supply chain disruption (e.g., port congestion, air freight spike), HSSM may temporarily apply a "freight surcharge" to imported SKUs. This is shown as a separate line on invoices and is removed when conditions normalize. Buyers will be informed before it is applied.
+
+Locally Manufactured Products:
+Pakistani-manufactured stationery (notebooks, paper from local mills, local pen brands) is not subject to currency-linked price changes. These are reviewed only at the start of each fiscal year (July 1).
+
+Framework Agreement Clients:
+Clients with active Framework Agreements are protected from price escalation clauses up to 15% exchange movement. Beyond this threshold, a renegotiation meeting will be scheduled with 7 days notice.

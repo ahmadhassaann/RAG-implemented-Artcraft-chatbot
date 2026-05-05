@@ -1,0 +1,45 @@
+Document ID: Doc88
+Category: Inventory & Stock
+Title: Warehouse Operations & Stock Handling Standards
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+HSSM's warehouse is the physical heart of its operation. Proper stock handling ensures product quality is preserved from the point of receipt from suppliers to final delivery to buyers. This document outlines warehouse layout, handling standards, and quality control protocols.
+
+Warehouse Facility Overview:
+- Location: Rawalpindi (main warehouse)
+- Total area: approximately 12,000 sq ft covered storage
+- Racking system: 5-tier heavy-duty pallet racking
+- Temperature control: Fans + ventilation (maintained at 20–30°C); dedicated AC section for heat-sensitive items (thermal paper, certain inks)
+- Security: CCTV, gated entry, access control for warehouse staff only
+
+Warehouse Layout Zones:
+Zone 1 — Receiving Bay: Incoming supplier deliveries inspected and logged
+Zone 2 — Active Pick Zone: Fast-moving SKUs (Class A) shelved at ground to mid-level for fast picking
+Zone 3 — Bulk Storage Zone: High-quantity reserve stock on upper racking
+Zone 4 — Reserved Stock Area: Pre-allocated buyer reservations, segregated and tagged
+Zone 5 — Dispatch Bay: Packed orders staged for courier pickup or van loading
+Zone 6 — Returns Area: Returned goods from buyers, pending inspection
+Zone 7 — Clearance/Dead Stock Area: Slow movers awaiting clearance action
+
+Receiving & Goods-In Process:
+1. Delivery vehicle arrives → security log entry
+2. Delivery note matched to HSSM purchase order
+3. Quantity count performed (100% count for orders <500 units; sampling for large bulk)
+4. Physical condition check: damaged/wet/crushed units rejected and logged
+5. Acceptable stock entered into WMS (barcode scan or manual entry)
+6. Items shelved in correct zone by warehouse team
+
+Product Handling Rules:
+- Paper products: stored horizontally on pallets, never stood vertically (prevents warping)
+- Cartridges/toner: stored in anti-static environment, not exposed to heat or sunlight
+- Machines (laminators, shredders): stored in original factory packaging until dispatch
+- Thermal paper: stored away from heat sources; FIFO (first in, first out) strictly applied
+- Adhesives/glues: stored at room temperature; not near heat sources
+
+FIFO Policy:
+All products dispatched on First In, First Out basis. Older stock always picked before newer stock of same SKU. Prevents expiry and ensures freshness of consumables.
+
+Staff & Safety:
+Warehouse staff trained on manual handling (no items above 25 kg lifted alone), forklift operation (certified operator only), fire safety, and product care. Monthly safety drills conducted.

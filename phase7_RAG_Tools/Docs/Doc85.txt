@@ -1,0 +1,87 @@
+Document ID: Doc85
+Category: Inventory & Stock
+Title: Product Bundle Catalog — Pre-Packed Wholesale Bundle Offers
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+HSSM offers curated product bundles that combine complementary items into a single purchase unit at a discounted combined price. Bundles simplify ordering, provide cost savings, and are ready for direct resale by retail buyers. This document catalogs all available bundle types.
+
+Why Bundles?
+- Convenience: One SKU to order instead of many
+- Cost saving: Bundle price is 8–18% cheaper than buying items individually
+- Resale ready: Retail-packaged bundles can be sold directly to end consumers
+- Display-ready: Many bundles come in branded display boxes
+
+Current Bundle Categories:
+
+BUNDLE TYPE 1: Office Starter Kit
+Contents:
+- 1 box A4 paper (5 reams, 80 GSM)
+- 2 boxes ballpoint pens (12 pens each, blue + black)
+- 1 pack sticky notes (5 pads, 76×76mm)
+- 1 stapler + 2 boxes staple pins (24/6)
+- 1 scissors (medium)
+- 1 correction fluid
+- 1 pack rubber bands (mixed)
+- 2 arch lever files
+
+Bundle SKU: BND-OFFICE-STARTER
+Bundle Price: PKR 2,800 (vs. PKR 3,350 individual = saving PKR 550)
+MOQ: 5 bundles
+Packaging: Branded HSSM carry box
+
+BUNDLE TYPE 2: School Student Kit
+Contents:
+- 1 geometry set (compass, ruler, protractor, set squares)
+- 12 HB pencils
+- 1 eraser (large)
+- 2 pencil sharpeners
+- 1 30cm ruler
+- 1 correction pen
+- 1 pack colored pencils (12 colors)
+- 3 notebooks (single line, A4)
+
+Bundle SKU: BND-SCHOOL-STUDENT
+Bundle Price: PKR 850 (vs. PKR 1,080 individual = saving PKR 230)
+MOQ: 12 bundles
+Packaging: Polybag sealed, labeled for retail display
+
+BUNDLE TYPE 3: Printer Consumables Pack
+Contents:
+- 2 black toner cartridges (choose model at order: Brother TN-2280 or HP CF217A)
+- 1 box A4 paper (5 reams)
+- 1 drum unit compatible (for chosen toner model)
+- 1 printer cleaning kit
+
+Bundle SKU: BND-PRINTER-CONSM (specify toner model)
+Bundle Price: PKR 7,500–11,000 depending on toner model
+MOQ: 2 bundles
+Packaging: Outer carton with product list on side
+
+BUNDLE TYPE 4: Lamination Business Kit
+Contents:
+- 1 A4 pouch laminator (basic 2-roller)
+- 5 boxes lamination pouches (A4, 80 micron, 100 pouches/box)
+- 1 box ID card pouches (100 pcs)
+- 1 corner rounder
+
+Bundle SKU: BND-LAMINAT-BUSI
+Bundle Price: PKR 9,200 (vs. PKR 11,500 individual = saving PKR 2,300)
+MOQ: 2 bundles
+
+BUNDLE TYPE 5: Reception / Counter Kit
+Contents:
+- 1 desktop calculator (12-digit, solar+battery)
+- 1 stapler + staple pins
+- 1 tape dispenser + 3 tape rolls
+- 1 pen holder + 6 assorted pens
+- 1 notepad (A5, 100 sheets)
+- 1 rubber stamp ink pad
+
+Bundle SKU: BND-RECEPTION-KIT
+Bundle Price: PKR 1,650 (vs. PKR 2,100 individual = saving PKR 450)
+MOQ: 5 bundles
+
+Custom Bundle Creation:
+Buyers can request custom bundles (minimum 20 units) with their choice of products. HSSM quotes a bundle price within 24 hours. Custom bundles can also be private-labeled.

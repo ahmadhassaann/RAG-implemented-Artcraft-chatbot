@@ -1,0 +1,43 @@
+Document ID: Doc62
+Category: Ordering & Logistics
+Title: Freight Charges Schedule & Volumetric Weight Policy
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+When orders do not qualify for free delivery, freight charges are applied based on actual weight, volumetric weight, or delivery zone — whichever is greater. This document provides the full freight charge schedule.
+
+Weight-Based Freight Charges (Road):
+
+| Weight Slab        | Zone B (Punjab) | Zone C (Major Cities) | Zone D (Remote)  |
+|--------------------|-----------------|----------------------|------------------|
+| Up to 5 kg         | PKR 200         | PKR 350              | PKR 500          |
+| 5.1–10 kg          | PKR 350         | PKR 550              | PKR 800          |
+| 10.1–20 kg         | PKR 550         | PKR 850              | PKR 1,400        |
+| 20.1–50 kg         | PKR 1,000       | PKR 1,600            | PKR 2,800        |
+| 50.1–100 kg        | PKR 1,800       | PKR 2,800            | PKR 5,000        |
+| 100+ kg            | Negotiated      | Negotiated           | Negotiated       |
+
+Volumetric Weight Formula:
+Freight is calculated on actual weight OR volumetric weight — whichever is higher.
+Volumetric weight = (Length × Width × Height in cm) ÷ 5,000
+
+Example: A box 60cm × 40cm × 30cm weighs 8kg actual.
+Volumetric = (60 × 40 × 30) ÷ 5,000 = 72,000 ÷ 5,000 = 14.4 kg
+Freight charged on: 14.4 kg (higher than actual 8 kg)
+
+Freight for Express / Air:
+Air freight surcharge: 3× road freight rate. Available for Zones B–D.
+Same-day motorcycle courier (Zone A only): PKR 150–350 per trip.
+
+Heavy / Bulky Freight (Industrial Items):
+Industrial shredders, large laminators, roll laminators, bulk paper pallets require specialized freight. Quotation provided separately on request.
+
+Freight Invoice:
+Freight charges are shown as a separate line item on the HSSM tax invoice. GST applicable on freight charges as per current FBR rules.
+
+Freight Claims:
+If goods arrive damaged (transit damage), HSSM will investigate with the courier partner. Keep all packaging intact and photograph damage before signing the delivery receipt. Claims submitted after delivery acknowledgement without documented damage may not be processed.
+
+Third-Party Logistics (Buyer's Own Courier):
+Buyers may arrange self-pickup or provide their own courier account. In such cases, HSSM is not liable for transit damage after handover to buyer's courier.

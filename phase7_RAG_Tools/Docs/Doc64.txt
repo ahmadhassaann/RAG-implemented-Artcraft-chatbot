@@ -1,0 +1,59 @@
+Document ID: Doc64
+Category: Ordering & Logistics
+Title: Order Tracking System & Shipment Status Updates
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+HSSM provides full order tracking capability from order confirmation through to delivery. This document explains all tracking touchpoints and how buyers can access real-time status.
+
+Order Lifecycle — Status Stages:
+
+Stage 1: ORDER CONFIRMED
+- Triggered when payment received or credit approved
+- Buyer receives email + WhatsApp notification with HSSM Order ID
+- Portal status updated to "Confirmed"
+
+Stage 2: PICKING IN PROGRESS
+- Warehouse team picks items from shelves
+- Quality check performed (quantity + condition)
+- Estimated duration: 1–6 hours depending on order size
+
+Stage 3: PACKED & READY FOR DISPATCH
+- Order packed and labeled
+- Invoice finalized and attached
+- Awaiting courier pickup or HSSM van loading
+
+Stage 4: DISPATCHED
+- Buyer notified via WhatsApp: "Your order has been dispatched. Tracking: [LINK/NUMBER]"
+- For HSSM fleet: estimated arrival time shared
+- For courier: courier tracking number shared (TCS / Leopards / M&P AWB number)
+
+Stage 5: OUT FOR DELIVERY
+- Same-day notification (Zone A) or estimated delivery window
+- Buyer's contact number shared with delivery person for coordination
+
+Stage 6: DELIVERED
+- Delivery confirmed in system upon delivery receipt signature
+- Portal updated to "Delivered"
+- Invoice finalized in accounts
+
+How to Track Your Order:
+
+Method 1: HSSM Customer Portal
+Login → My Orders → Click Order ID → View real-time status
+
+Method 2: WhatsApp
+Message "TRACK [OrderID]" to HSSM WhatsApp Business number
+
+Method 3: Call HSSM Dispatch Team
+Phone: 0300-XXXXXXX (Ext. 3 for dispatch)
+Business hours: Mon–Sat 9am–6pm
+
+Courier Tracking (Third-Party):
+- TCS: track.tcs.com.pk using AWB number
+- Leopards: leopardscourier.com.pk
+- M&P: ecom.moversnpackers.com
+
+Failed Delivery Attempts:
+If delivery fails (buyer not available), courier makes 2 attempts. After 2 failures, parcel held at courier hub for 5 days. If uncollected, returned to HSSM warehouse. Re-delivery fees apply.

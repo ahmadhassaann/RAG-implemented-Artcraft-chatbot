@@ -1,0 +1,62 @@
+DOCUMENT 117 OF 150
+CATEGORY: Advanced Product Knowledge — Paper Products Deep Dive
+TITLE: Complete Paper Specifications Guide: GSM, Brightness, Opacity, and Printer Compatibility
+
+Paper is the highest-revenue product category in the wholesale stationery market and also the most technically complex. Retailers who understand paper specifications can advise customers accurately, prevent printer damage and paper waste, and differentiate their offering from competitors who simply sell "A4 paper" without guidance. This document provides the most comprehensive paper specification reference available for our market.
+
+UNDERSTANDING GSM (Grams Per Square Meter)
+GSM is the weight of one square meter of paper. It is the most important single specification for predicting paper behaviour in printing and handling. In the Pakistani market, the following GSM ranges and their properties are most relevant:
+
+60-70 GSM: Very thin, semi-transparent paper. Used in Quran printing, airmail stationery, and some economy copy paper. Show-through (seeing print from the other side) is significant. Not recommended for double-sided printing. Wholesale: PKR 800-950 per ream.
+
+75 GSM: The standard for most Pakistani offices. Adequate opacity for single-sided printing with minimal show-through. Feeds reliably in most laser and inkjet printers. The IK Yellow 75 GSM is our best-selling paper SKU. Wholesale: PKR 1,050-1,200 per ream.
+
+80 GSM: The international office standard. Noticeably crisper feel than 75 GSM. Recommended for double-sided printing, formal documents, and color printing where vibrancy matters. Feedsmore reliably in high-speed photocopiers. Wholesale: PKR 1,200-1,400 per ream.
+
+90 GSM: Heavy copy paper. Used for letterheads, formal correspondence, and certificates. Has a substantial feel that conveys professionalism. Less common in general office use due to price. Wholesale: PKR 1,600-1,900 per ream.
+
+100-120 GSM: Card-weight paper for light cardstock applications — menus, name card blanks, report covers. May require adjustment of printer tray settings. Wholesale: PKR 2,000-2,800 per ream.
+
+160-200 GSM: Heavy card — used for business cards, postcards, and greeting cards. Requires a card-capable printer or laser printer with manual feed. Wholesale: PKR 3,500-5,500 per ream depending on finish.
+
+250-300 GSM: Cardboard weight — used for invitations, premium packaging inserts, and professional business cards. Wholesale: PKR 6,000-9,000 per ream.
+
+UNDERSTANDING BRIGHTNESS
+Brightness measures how much blue light a paper reflects, expressed as a percentage. The ISO brightness standard is most common in our market. Key brightness levels:
+
+80-84 ISO: Economy paper with a slightly yellowish or cream tint. Adequate for internal documents. Less visually crisp for color printing.
+
+88-92 ISO: Standard bright white paper — the IK Yellow range achieves approximately 90 ISO brightness, which appears clean white to the eye.
+
+96-104 ISO: Ultra-bright paper. Double A Premium achieves 102 ISO — this "extra whiteness" makes text sharper and colors more vibrant. Recommended for photo-quality and color document printing.
+
+UNDERSTANDING OPACITY
+Opacity is the percentage of light blocked by the paper. Higher opacity means less show-through when text is printed on one side. Key opacity benchmarks for double-sided printing: below 88% opacity causes noticeable show-through on double-sided prints; 90-92% opacity is adequate for most double-sided printing; above 92% opacity is recommended for high-volume double-sided printing as in large report production.
+
+PRINTER COMPATIBILITY GUIDE
+Different printer technologies interact with paper differently. For laser printers: minimum 75 GSM recommended, optimal 80 GSM. Smooth paper surface (not textured) feeds better. Avoid heavily coated glossy paper in laser printers as the fuser heat can cause the coating to melt. For inkjet printers: minimum 80 GSM for standard printing; coated inkjet paper (specifically designed) for photo-quality prints; avoid 100% recycled paper in inkjets as rough fiber surface causes ink bleeding. For high-speed photocopiers (above 50 pages per minute): 80 GSM is strongly recommended. 70 GSM causes significantly higher jam rates in high-speed machines. For thermal printers (receipt printers): use dedicated thermal paper rolls — standard A4 paper cannot be used in thermal printers.
+
+PAPER SIZES AVAILABLE IN OUR MARKET
+A4 (210 x 297mm): Universal standard for Pakistan. Most printers and photocopiers are configured for A4.
+A3 (297 x 420mm): Architectural drawings, large spreadsheets, posters. Available in 75 GSM and 80 GSM.
+A5 (148 x 210mm): Small notebooks, receipt books, prescription pads. Available in 70 GSM and 80 GSM in packs.
+Legal (216 x 356mm): Used in some legal document systems — less common in Pakistan which predominantly uses A4.
+Letter (216 x 279mm): US standard — required for some US-designed form templates used by international organizations in Islamabad.
+Foolscap (216 x 330mm): Older government standard — still used in many ministries and courts. Available in 70 GSM.
+
+BRAND-BY-BRAND COMPARISON FOR A4 80 GSM
+IK Yellow (Malaysia): Brightness 102 ISO, opacity 91%, weight consistency ±2 GSM, whiteness B-grade. Best value premium paper. Wholesale PKR 1,200-1,350.
+Double A (Thailand): Brightness 104 ISO, opacity 92%, weight consistency ±1 GSM, whiteness AAA-grade. Most consistent quality available. Preferred by corporate procurement. Wholesale PKR 1,300-1,500.
+Rotatrim (South Africa): Brightness 98 ISO, opacity 90%, FSC certified sustainable forestry. Popular with sustainability-conscious corporate buyers. Wholesale PKR 1,250-1,400.
+Paperline Gold (Thailand): Brightness 96 ISO, opacity 90%, good quality at slightly lower price than Double A. Wholesale PKR 1,150-1,280.
+Packages Limited (Pakistan): Brightness 88-92 ISO, opacity 88%, local production. Adequate for economy internal office use. Wholesale PKR 950-1,100.
+Greenstar Recycled (Pakistan): 70% recycled content, brightness 82 ISO, opacity 86%. Suitable for internal drafts and sustainability-mandated procurement. Wholesale PKR 1,000-1,150.
+
+Q: A corporate customer complains that their color prints look dull and washed out. They are using 75 GSM paper. What do you advise?
+A: Two factors are most likely causing the issue. First, 75 GSM paper has lower brightness (typically 88-92 ISO) which reduces color vibrancy. Upgrading to Double A 80 GSM (104 ISO brightness) will noticeably improve color output. Second, check whether the paper is inkjet-compatible — standard copy paper absorbs inkjet ink unevenly. For high-quality color inkjet printing, a dedicated coated inkjet paper (available in 90-120 GSM) will produce dramatically better results. Wholesale price for A4 coated inkjet paper is PKR 1,800-2,400 per 250-sheet pack.
+
+Q: A school headmaster wants to buy the cheapest possible paper for student worksheets. What is your recommendation?
+A: For black-and-white student worksheet printing on a laser printer, 75 GSM IK Yellow or Packages Limited 75 GSM is the most cost-effective choice. At PKR 1,050-1,100 per ream, it delivers adequate quality for classroom use. The cost per printed page is approximately PKR 2-2.5 including toner, which is the industry standard for classroom printing. Buying in box quantities (5 reams) reduces per-ream cost by 3-5% and qualifies for bulk discount tiers at the wholesale level.
+
+Q: What is the difference between acid-free paper and standard copy paper for long-term document preservation?
+A: Standard copy paper is manufactured with wood pulp that contains lignin and acid compounds. Over 20-30 years, these acids cause the paper to yellow and become brittle — a process called acid degradation. Acid-free paper (also called archival paper) uses purified wood pulp or cotton fiber with a neutral or alkaline pH, which dramatically slows degradation. Documents printed on acid-free paper can remain legible and physically intact for 100-200 years under proper storage conditions. For legal documents, property records, and important certificates that must remain valid for decades, acid-free archival paper is strongly recommended. Archival 80 GSM acid-free paper is available wholesale at PKR 1,800-2,400 per ream — a premium worth paying for documents with long-term legal or historical significance.

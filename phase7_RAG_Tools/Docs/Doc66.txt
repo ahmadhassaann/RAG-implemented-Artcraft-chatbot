@@ -1,0 +1,47 @@
+Document ID: Doc66
+Category: Ordering & Logistics
+Title: Bulk & Pallet Order Handling — Large Volume Logistics
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+For large-volume buyers requiring pallet-level shipments, HSSM has a specialized bulk logistics process. This document covers pallet orders, freight vehicle booking, and large-order SLAs.
+
+Definition of Bulk / Pallet Order:
+An order qualifies as "bulk/pallet" when:
+- Total order weight exceeds 200 kg, OR
+- Total carton count exceeds 50 boxes, OR
+- Buyer requests pallet delivery explicitly
+
+Pallet Preparation:
+- Standard wooden pallet dimensions: 120cm × 100cm × 14cm
+- Maximum pallet height (stacked): 180cm
+- Maximum pallet weight: 800–1,000 kg (depending on product fragility)
+- Multiple pallets consolidated or shipped separately based on product fragility
+
+Freight Vehicle Options for Bulk Orders:
+
+| Vehicle Type     | Capacity         | Coverage          | Approx. Cost         |
+|------------------|------------------|-------------------|----------------------|
+| Motorcycle (small) | Up to 15 kg    | City only         | PKR 150–300          |
+| Pickup Van       | Up to 500 kg     | City + zone B     | PKR 1,500–4,000      |
+| Half-Body Truck  | 1,000–2,500 kg   | Nationwide        | PKR 6,000–20,000     |
+| Full-Body Truck  | 3,000–8,000 kg   | Nationwide        | PKR 15,000–50,000    |
+| 20ft Container   | Up to 20 tons    | Nationwide        | Negotiated           |
+
+Vehicle Booking Lead Time:
+- Pickup van: available same day or next day
+- Half/full truck: require 24–48 hours advance booking
+- Container: 3–5 days advance booking
+
+Dedicated Freight Runs:
+Key account clients can arrange dedicated scheduled freight runs (e.g., weekly truck from Islamabad to Karachi). Pricing negotiated in framework agreement.
+
+Buyer Offloading Responsibility:
+For truck deliveries, buyer is responsible for arranging offloading labor at their end. HSSM provides loading labor at dispatch warehouse only.
+
+Pallet Return:
+If wooden pallets are used, buyer may keep the pallet. HSSM does not charge for pallet material in bulk orders.
+
+Customs & Intercity Checkposts:
+HSSM prepares all necessary delivery challans and goods movement documentation for intercity freight. Buyers should note that police/customs checkpost delays (especially in Balochistan, KPK interior) may extend delivery times beyond estimates.

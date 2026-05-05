@@ -1,0 +1,51 @@
+Document ID: Doc71
+Category: Customer Account Management
+Title: New Customer Onboarding Process — Step-by-Step Registration Guide
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+This document guides new businesses through the complete onboarding process to become a verified HSSM wholesale account. Only verified accounts can access wholesale pricing and credit facilities.
+
+Who Can Register?
+HSSM is a business-to-business (B2B) wholesaler. The following business types are eligible:
+- Stationery shops and retailers
+- Schools, colleges, and educational institutions
+- Printing and photocopying businesses
+- Corporate purchasing departments
+- Government and semi-government procurement offices
+- IT and computer accessory retailers
+- Office suppliers and resellers
+
+Step 1: Initial Inquiry
+Contact HSSM via:
+- Portal: portal.hssm.pk → "Register as Buyer"
+- WhatsApp: 0300-XXXXXXX (message "NEW ACCOUNT")
+- Walk-in at HSSM counter
+- Email: onboarding@hssm.pk
+
+Step 2: Submit Business Details
+Complete the HSSM Business Registration Form with:
+- Business Name (as per legal registration)
+- Business Address (primary + delivery address if different)
+- Owner / Authorized Contact Name
+- CNIC of Owner / Authorized Signatory
+- NTN Number (if applicable)
+- STRN (Sales Tax Registration Number, if applicable)
+- Type of business (retailer / corporate / institution / government)
+- Estimated monthly purchase volume
+
+Step 3: Document Submission (KYC — See Doc72)
+Submit required KYC documents. Account activation held pending KYC completion.
+
+Step 4: Account Tier Assignment
+Based on declared purchase volume and business type, HSSM assigns initial account tier (Bronze/Silver). Tier can be upgraded after 3 months of trading history.
+
+Step 5: Account Activation
+HSSM onboarding team reviews and activates account within 1–3 business days. Buyer receives:
+- HSSM Account ID
+- Login credentials for HSSM Customer Portal
+- Welcome kit (pricing guide, product catalog PDF, account manager contact)
+
+Step 6: First Order
+New accounts start on advance payment. Credit facility reviewed after 3 months.

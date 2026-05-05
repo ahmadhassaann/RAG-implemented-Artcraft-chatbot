@@ -1,0 +1,50 @@
+Document ID: Doc69
+Category: Ordering & Logistics
+Title: Backorder, Pre-Order & Out-of-Stock Handling Policy
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+When items are temporarily out of stock, buyers can choose to backorder them or pre-order new arrivals. This document explains how HSSM manages inventory shortfalls and buyer expectations.
+
+Stock Status Categories on HSSM Portal:
+
+1. IN STOCK — Available for immediate dispatch
+2. LOW STOCK — Less than 20% of standard stock level; order soon
+3. ON BACKORDER — Temporarily out of stock; expected replenishment date shown
+4. PRE-ORDER — New SKU arriving soon; not yet in HSSM warehouse
+5. DISCONTINUED — No longer stocked by HSSM; alternatives recommended
+
+How Backorders Work:
+
+When a buyer places an order for a backordered item:
+1. Buyer places order normally via portal/WhatsApp
+2. HSSM confirms backorder status and provides estimated restock date
+3. Buyer accepts expected date and order is locked in
+4. Price at time of backorder placement is honored when stock arrives
+5. Dispatch occurs within 24 hours of stock arrival
+
+Backorder Cancellation:
+Buyer may cancel backorder at any time before dispatch without penalty.
+Payment for backorders:
+- Advance payment orders: payment held, refundable if cancelled
+- Credit account orders: invoiced only when dispatched (not at order placement)
+
+Pre-Order Policy:
+Pre-orders for new SKUs (especially imported products with scheduled arrival):
+- Confirmed via official HSSM pre-order form
+- Expected arrival date stated (not guaranteed — import timelines subject to change)
+- Price locked at pre-order time
+- Priority allocation: pre-orders fulfilled before general stock is opened for sale
+
+Substitution Offers:
+If an exact item is backordered for more than 10 business days, HSSM will proactively offer a substitution (compatible or equivalent product). Buyer can accept or wait for original.
+
+Out-of-Stock Notification:
+Buyers on HSSM portal can enable "Notify Me" for specific SKUs. When stock arrives, automatic WhatsApp/email notification sent.
+
+Impact on Mixed Orders:
+If a multi-item order contains backordered items, buyer may choose:
+a) Ship available items now; backorder items later (split shipment — may incur extra freight)
+b) Hold entire order until all items available
+c) Remove backordered items from order

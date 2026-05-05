@@ -1,0 +1,54 @@
+Document ID: Doc77
+Category: Customer Account Management
+Title: Multi-User Account Management & Authorized Buyer Policy
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+Corporate buyers, institutions, and larger businesses often need multiple staff members to access the HSSM account and place orders. HSSM supports multi-user account management with role-based access controls.
+
+Account Types:
+
+1. Single-User Account
+   - One login credential (owner/proprietor)
+   - Full access to all account features
+   - Standard for small shops and sole proprietors
+
+2. Multi-User Account (Business Account)
+   - Primary account holder (Admin) + additional authorized users
+   - Available for: registered companies, institutions, government departments
+   - No extra charge for multi-user access
+
+Setting Up Additional Users:
+
+Step 1: Admin logs into HSSM portal → Account Settings → Manage Users
+Step 2: Click "Add New User"
+Step 3: Enter new user's details:
+   - Full name
+   - Mobile number
+   - Email address
+   - Role (see below)
+Step 4: HSSM sends verification SMS to new user's mobile
+Step 5: New user sets their own password
+
+User Roles & Permissions:
+
+| Role           | Can Browse | Can Order | Can View Financials | Can Approve Orders | Can Manage Users |
+|----------------|-----------|-----------|--------------------|--------------------|-----------------|
+| Admin          | Yes       | Yes       | Yes                | Yes                | Yes             |
+| Purchaser      | Yes       | Yes       | No                 | No                 | No              |
+| Finance        | Yes       | No        | Yes                | No                 | No              |
+| Viewer         | Yes       | No        | No                 | No                 | No              |
+| Approver       | Yes       | No        | Yes                | Yes                | No              |
+
+Order Approval Workflow (Optional):
+Companies can enable a two-step approval: Purchaser places order → Approver reviews and confirms → HSSM processes. This helps enforce internal procurement controls.
+
+Removing a User:
+Admin can deactivate a user at any time. Orders placed by deactivated user remain valid. Credentials of deactivated user stop working immediately.
+
+Responsibility:
+Account Admin is responsible for all orders placed by their authorized users. HSSM holds the registered account liable for payments — not individual users.
+
+Government / Institution Special:
+Government departments may request department-code separation so that different wings can order independently but consolidate under one account statement.

@@ -1,0 +1,65 @@
+DOCUMENT 91 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Top 30 Frequently Asked Questions by Wholesale Stationery Retailers
+
+This document compiles the 30 questions most frequently asked by retailers when contacting our market, organized by frequency. These are drawn from call logs, WhatsApp interactions, and in-person inquiries. This knowledge base is intended for use by chatbot and voice agent systems to answer common retailer queries without requiring human agent involvement.
+
+1. What is the minimum order quantity for ball pens? Answer: MOQ is one box (typically 50 pieces for economy brands, 12 pieces for premium brands). Mixed colors within a brand count together toward MOQ.
+
+2. Do you deliver to my area? Answer: We deliver to all Islamabad and Rawalpindi areas (Zone 1) via own vehicles. Outstation delivery to major cities is via TCS and Leopards. Confirm your specific area by sharing your address.
+
+3. What is the price of A4 paper? Answer: A4 75 GSM (IK Yellow) is PKR 1,050-1,200 per ream wholesale. A4 80 GSM is PKR 1,200-1,400 per ream. Box of 5 reams is discounted. Current exact price is on the customer portal.
+
+4. How do I place an order? Answer: Orders can be placed by phone, WhatsApp to the order number, the customer portal, or in person at our market. Your account number must be provided for all remote orders.
+
+5. When will my order be delivered? Answer: Zone 1 orders confirmed before 3 PM are typically delivered the following business day. Check the portal or WhatsApp for your specific order status.
+
+6. Can I get a price list? Answer: Yes. The current price list is downloadable from the customer portal. Registered retailers receive an updated price list by WhatsApp at the start of each month.
+
+7. How do I register as a new retailer? Answer: Provide your CNIC copy, shop address proof, and contact number to our registration team by visiting in person, calling the registration line, or WhatsApp messaging.
+
+8. Do you have Reynolds pens in stock? Answer: Reynolds 045 and Jiffy are almost always in stock. Check the portal for real-time availability or WhatsApp the order number with your specific model inquiry.
+
+9. What is the price of HP cartridges? Answer: Compatible HP 678 Black is PKR 350-500 wholesale. OEM HP 678 Black is PKR 1,400-1,700 wholesale. Specific model pricing is on the portal.
+
+10. Do you sell Casio calculators? Answer: Yes. Casio FX-82MS (PKR 800-1,000 wholesale), FX-991ES Plus (PKR 1,800-2,200), and MS-20UC basic calculator (PKR 500-700) are regularly stocked.
+
+11. What is your return policy? Answer: Returns accepted within 30 days for undamaged, unopened goods in original packaging. A 10% restocking fee applies. All sales of clearance items are final.
+
+12. Can I get credit terms? Answer: Credit terms are available after 3 months of advance payment trading with no issues. Apply through your account manager with required documentation.
+
+13. Is there a discount for large orders? Answer: Yes. 10% off for orders above PKR 10,000, 15% off above PKR 25,000, and 20% off above PKR 75,000 net order value. Account tier discounts stack separately.
+
+14. Do you have Stabilo highlighters? Answer: Yes. Stabilo Boss individual highlighters and wallet sets are regularly stocked. Check the portal for current availability and pricing.
+
+15. What is the delivery charge? Answer: Free delivery for Zone 1 orders above PKR 5,000. Charges of PKR 150-200 apply below this threshold. Outstation freight charged at PKR 15-20 per kg.
+
+16. Can I order by WhatsApp? Answer: Yes. WhatsApp ordering is our most popular channel. Send your order list with your account number to the dedicated order WhatsApp number (obtainable from your account manager).
+
+17. Do you have Faber-Castell products? Answer: Yes. Faber-Castell pencils, colour pencils, pens, and art products are regularly stocked. Full Faber-Castell catalog on the portal.
+
+18. How do I check my account balance? Answer: Log into the customer portal and navigate to Account Statement. Your current balance, open invoices, and payment history are all visible there.
+
+19. Do you sell laminators? Answer: Yes. A4 laminators start from PKR 5,500-7,500 wholesale. A4/A3 combination models also available. Laminating pouches stocked in 80 and 125 micron.
+
+20. Can I get a tax invoice for my GST filing? Answer: Yes. All invoices issued are compliant tax invoices. Provide your NTN and STRN to your account manager for inclusion on invoices.
+
+21. Are products available in bulk for schools? Answer: Yes. Institutional and school bulk orders are welcome with additional institutional pricing available for verified registered schools. Contact your account manager.
+
+22. Do you have stamp pads? Answer: Yes. Standard stamp pads in black, red, and blue are in stock. Self-inking stamps, date stamps, and custom stamps are also available.
+
+23. What is the price of OPP tape? Answer: 48mm x 100m OPP brown tape is PKR 80-110 per roll wholesale. Box of 36 rolls is discounted. Check portal for current exact pricing.
+
+24. Can I order Pilot pens? Answer: Yes. Pilot G2, V5, BPS-GP, and fountain pen range are regularly stocked. Premium pilot products have MOQ of 6 pieces. Check the portal for availability.
+
+25. How do I track my order? Answer: Track through the customer portal under My Orders, or WhatsApp your order reference number to the order team during business hours.
+
+26. Do you sell shredders? Answer: Yes. Strip-cut and cross-cut shredders are available. Basic personal shredders start at PKR 3,500-5,000 wholesale. Office shredders and heavy-duty models also available.
+
+27. What payment methods do you accept? Answer: Bank transfer, EasyPaisa, JazzCash, and cash (in-person only). Cheques accepted from established credit account holders. No credit card payments currently.
+
+28. Do you have A3 paper? Answer: Yes. A3 80 GSM (IK Yellow equivalent) is available wholesale at PKR 2,400-2,800 per ream. Slower-moving than A4, usually in stock in smaller quantities.
+
+29. Can I get custom printed items? Answer: Custom NCR books, register books, stamps, presentation folders, and exercise book covers are available for minimum quantities. Lead times vary by product. Discuss with your account manager.
+
+30. What are your business hours? Answer: Market and order team hours are Monday to Saturday 9:00 AM to 6:00 PM. WhatsApp orders can be placed any time and are processed next business day if received after hours.

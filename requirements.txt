@@ -1,0 +1,27 @@
+# Web Framework
+fastapi
+uvicorn
+
+# AI Model
+ollama
+
+# Speech to Text
+moonshine-voice
+openai-whisper
+sounddevice
+scipy
+numpy
+
+# Text to Speech
+pyttsx3
+
+# Audio
+soundfile
+
+# PyTorch with CUDA for GPU
+torch
+torchaudio
+
+# Vector DB for Phase 8 RAG
+chromadb
+requests

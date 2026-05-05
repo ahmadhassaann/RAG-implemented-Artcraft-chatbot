@@ -1,0 +1,67 @@
+Document ID: Doc90
+Category: Inventory & Stock
+Title: Stock Audit, Discrepancy Handling & Loss Prevention Policy
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+Maintaining accurate stock records is essential for customer trust, financial integrity, and operational efficiency. This document covers HSSM's stock audit methodology, how discrepancies are handled, and the measures in place to prevent inventory loss.
+
+Types of Stock Audits Conducted by HSSM:
+
+1. Perpetual / Real-Time Tracking
+   - Every goods-in and goods-out movement logged instantly in WMS via barcode scan
+   - Dashboard shows live stock levels 24/7
+   - Accessible by: procurement team, warehouse manager, account managers (read-only)
+
+2. Cycle Counting (Ongoing)
+   - 10% of all SKUs counted physically each week
+   - High-value and fast-moving SKUs (Class A) counted weekly
+   - Lower-velocity SKUs counted monthly
+   - Cycle count team operates independently from picking team (segregation of duties)
+
+3. Spot Audit (Random / Triggered)
+   - Triggered when: a buyer disputes quantity, a shortage is suspected, or WMS shows anomaly
+   - Conducted within 4 hours of trigger
+   - Findings recorded and reported to operations manager
+
+4. Monthly Full-Section Count
+   - Each warehouse zone fully counted once per month (on rotation)
+   - Reconciled against WMS book stock
+   - Variance report generated
+
+5. Annual Physical Stocktake
+   - Full warehouse count every July (aligned with financial year end)
+   - Third-party auditor involved for Key Account or regulatory compliance
+   - Warehouse operations paused for 1–2 days during stocktake
+   - Buyers notified 2 weeks in advance of reduced dispatch capacity during stocktake
+
+Stock Discrepancy Handling:
+
+Minor Discrepancy (variance <1% by value):
+- Logged in WMS
+- WMS adjusted to match physical count
+- Root cause noted (likely counting error or unscan)
+
+Moderate Discrepancy (1–5% by value):
+- Formal investigation: recount, review of recent transactions, CCTV review if needed
+- Supplier invoices cross-checked
+- Report submitted to operations manager within 48 hours
+
+Major Discrepancy (>5% by value):
+- Escalated to HSSM director level
+- Potential theft investigation involving HR and security team
+- FIR (First Information Report) filed with police if theft confirmed
+- Internal controls reviewed and strengthened
+
+Loss Prevention Measures:
+- All warehouse staff subject to background verification during hiring
+- CCTV coverage: 100% of warehouse floor, loading bays, entry/exit points
+- Access control: only authorized staff permitted in warehouse (ID + biometric at entry)
+- No personal bags or mobile phones in active picking zones
+- Random bag checks at warehouse exit
+- Dual-person verification for high-value item picking (items >PKR 10,000/unit)
+- Supplier delivery never accepted without matching Purchase Order in WMS
+
+Buyer Impact of Stock Discrepancies:
+If a stock discrepancy causes a buyer to receive fewer items than invoiced, HSSM treats this as a short-shipment claim (see Doc58 — Return & Credit Note Policy). The financial loss from such discrepancies is borne by HSSM, not the buyer.

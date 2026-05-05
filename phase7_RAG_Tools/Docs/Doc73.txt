@@ -1,0 +1,59 @@
+Document ID: Doc73
+Category: Customer Account Management
+Title: Account Tier System — Bronze, Silver, Gold, Platinum & Key Account
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+HSSM operates a tiered account system that rewards loyalty and purchasing volume with progressively better pricing, credit, and service benefits. This document describes each tier, its criteria, and the benefits unlocked.
+
+Account Tiers Overview:
+
+BRONZE (Entry Level)
+- Criteria: Newly registered account or annual spend <PKR 300,000
+- Payment terms: Advance only
+- Credit limit: None
+- Discount slab: Standard wholesale price (0% additional)
+- Delivery: Standard terms
+- Support: General WhatsApp/email
+- Portal access: Standard
+
+SILVER
+- Criteria: Annual spend PKR 300,001 – PKR 1,200,000 OR 6 months consistent ordering
+- Payment terms: 7-day credit available
+- Credit limit: Up to PKR 50,000
+- Discount slab: +3% on standard wholesale for qualifying quantities
+- Delivery: Free delivery threshold reduced by 10%
+- Support: Dedicated support line priority
+- Portal access: Monthly statement download
+
+GOLD
+- Criteria: Annual spend PKR 1,200,001 – PKR 3,500,000 OR 12 months Silver with consistent payment
+- Payment terms: 15-day credit
+- Credit limit: Up to PKR 150,000
+- Discount slab: +7% on standard wholesale for qualifying quantities
+- Delivery: Free delivery threshold reduced by 20%
+- Support: Named account executive assigned
+- Additional: Access to early promotional announcements (48-hour advance notice)
+- Portal access: Full reporting + purchase analytics
+
+PLATINUM
+- Criteria: Annual spend PKR 3,500,001 – PKR 10,000,000
+- Payment terms: 30-day credit
+- Credit limit: Up to PKR 500,000
+- Discount slab: +12% on standard wholesale
+- Delivery: Custom delivery scheduling available
+- Support: Dedicated account manager (named) with direct mobile
+- Additional: Priority stock allocation, early access to new products
+- Portal: Advanced reporting + API access for ERP integration
+
+KEY ACCOUNT (By Invitation)
+- Criteria: Annual spend >PKR 10,000,000 OR strategic partnership
+- Payment terms: Up to 45-day credit
+- Credit limit: Negotiated (typically PKR 1M–5M+)
+- Discount: Individually negotiated, including framework agreement pricing
+- Support: Senior account director assigned; quarterly business reviews
+- Perks: Custom product sourcing, co-branding opportunities, dedicated freight runs
+
+Tier Review Process:
+Tiers are reviewed quarterly. Upgrades applied automatically. Downgrades communicated with 30-day notice — opportunity to increase purchase volume to retain tier.

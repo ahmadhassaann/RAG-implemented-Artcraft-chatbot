@@ -1,0 +1,53 @@
+Document ID: Doc86
+Category: Inventory & Stock
+Title: Stock Reservation & Pre-Allocation Policy for Wholesale Buyers
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+To ensure that high-demand buyers receive guaranteed stock — particularly during peak seasons or for large upcoming orders — HSSM offers a formal stock reservation and pre-allocation system. This document explains how reservations work, the deposit requirements, and the rules governing reserved inventory.
+
+Why Reserve Stock?
+- During peak seasons (back-to-school, year-end), fast-moving items sell out rapidly
+- Large tenders and bulk corporate orders need guaranteed availability
+- Advance reservations protect buyers from stock shortages and price changes
+
+Eligibility for Stock Reservation:
+- Any account tier may reserve stock (Silver and above get priority allocation during shortages)
+- Minimum reservation value: PKR 20,000 (below this, standard ordering is sufficient)
+
+How to Reserve Stock:
+
+Step 1: Submit Reservation Request
+- Via portal: My Orders → Reserve Stock
+- Via email: reserve@hssm.pk
+- Via WhatsApp: Send "RESERVE [Product] [Qty] [Date Needed]" to 0300-XXXXXXX
+
+Step 2: HSSM Confirms Availability & Issues Reservation Pro-Forma
+- HSSM confirms current + incoming stock levels
+- Pro-forma invoice issued with reservation details and deposit amount
+
+Step 3: Pay Reservation Deposit
+- Standard deposit: 25% of total reservation value
+- Peak season (July–August, December): 30% deposit required
+- Deposit is non-refundable if buyer cancels with less than 14 days notice
+
+Step 4: Stock Set Aside in HSSM Warehouse
+- Reserved stock physically segregated in "Reserved" section of warehouse
+- Tagged with buyer's account ID and reservation number
+
+Step 5: Confirm Final Order & Balance Payment
+- Buyer confirms final quantity (can reduce by up to 10% without penalty)
+- Remaining balance paid before dispatch
+- Dispatch within 24 hours of balance payment
+
+Reservation Hold Period:
+- Short-term reservation (delivery within 30 days): stock held for full period
+- Long-term reservation (delivery 30–90 days): HSSM may substitute with equivalent stock if original batch used; price difference absorbed by HSSM if substituted stock is higher cost
+
+Expiry of Reservation:
+If buyer does not confirm final order within 7 days of the agreed delivery date, reservation expires. Deposit forfeited. Stock released for general sale.
+
+Modifications:
+- Quantity increase requests: subject to stock availability at time of request
+- Quantity decrease: up to 10% reduction without penalty; more than 10% attracts partial deposit forfeiture

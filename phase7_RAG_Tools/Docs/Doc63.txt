@@ -1,0 +1,50 @@
+Document ID: Doc63
+Category: Ordering & Logistics
+Title: Packaging Standards & Shipment Protection Policy
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+HSSM follows strict packaging protocols to ensure goods arrive in excellent condition. This document describes packaging standards by product type and HSSM's shipment protection guarantees.
+
+Standard Packaging Materials Used:
+- Corrugated cardboard boxes: single-wall (for light items) and double-wall (for heavy/fragile items)
+- Bubble wrap: for machines, electronics, glass-front items
+- Air pillows / foam peanuts: void fill for mixed-category boxes
+- Stretch wrap (pallet): for bulk shipments on pallets
+- Tamper-evident tape: HSSM-branded tape for sealing all outgoing boxes
+- Moisture barrier bags: for paper products during monsoon season
+
+Packaging by Product Category:
+
+1. Paper Products (Reams, Notebooks)
+   - Original manufacturer cartons used where available
+   - Additional outer carton added for orders of 10+ reams
+
+2. Ink & Toner Cartridges
+   - Anti-static bags for individual cartridges
+   - Divided cardboard inserts to prevent contact between units
+   - "FRAGILE" sticker + "KEEP UPRIGHT" sticker applied
+
+3. Tech Accessories (Machines: Laminators, Shredders)
+   - Factory packaging retained (do not remove machine from original box for reboxing unless essential)
+   - Extra bubble wrap layer for outer carton
+   - Heavy-item labels applied
+
+4. Small Accessories (Pens, Staplers, Clips)
+   - Collected in display boxes or polybags, then packed in standard carton
+   - Multiple SKUs separated with labeled dividers
+
+5. Bulk / Pallet Orders
+   - Palletized using wooden or plastic pallets
+   - Stretch-wrapped 3 times
+   - Pallet tag with order details, weight, and handling instructions
+
+Labeling Requirements:
+Every outgoing package has:
+- HSSM dispatch label (order ID, buyer name, delivery address, contact)
+- Product content label (general description, number of pieces)
+- Handling labels as appropriate (fragile, this side up, keep dry)
+
+Unboxing Protocol for Buyers:
+Buyers should inspect all packages on delivery before signing. Any visible damage to packaging must be noted on the delivery receipt. Inner contents check within 24 hours for discrepancy claims.

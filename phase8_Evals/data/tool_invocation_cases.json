@@ -1,0 +1,260 @@
+{
+  "tool_invocation_cases": [
+    {
+      "case_id": "tool_calc_001",
+      "user_input": "What is 150 times 3?",
+      "expected_tool": "calculator",
+      "expected_args": {"expression": "150*3"},
+      "expected_result_in_response": "450",
+      "category": "arithmetic"
+    },
+    {
+      "case_id": "tool_calc_002",
+      "user_input": "Calculate the total: 100 + 250 + 75",
+      "expected_tool": "calculator",
+      "expected_args": {"expression": "100+250+75"},
+      "expected_result_in_response": "425",
+      "category": "arithmetic"
+    },
+    {
+      "case_id": "tool_calc_003",
+      "user_input": "What's 2000 divided by 8?",
+      "expected_tool": "calculator",
+      "expected_args": {"expression": "2000/8"},
+      "expected_result_in_response": "250",
+      "category": "arithmetic"
+    },
+    {
+      "case_id": "tool_calc_004",
+      "user_input": "10 boxes at 500 each, how much?",
+      "expected_tool": "calculator",
+      "expected_args": {"expression": "10*500"},
+      "expected_result_in_response": "5000",
+      "category": "business"
+    },
+    {
+      "case_id": "tool_cal_001",
+      "user_input": "What is today's date?",
+      "expected_tool": "calendar",
+      "expected_args": {},
+      "expected_result_in_response": "date",
+      "category": "date_inquiry"
+    },
+    {
+      "case_id": "tool_cal_002",
+      "user_input": "What are the holidays today?",
+      "expected_tool": "calendar",
+      "expected_args": {},
+      "expected_result_in_response": "event|date",
+      "category": "holidays"
+    },
+    {
+      "case_id": "tool_email_001",
+      "user_input": "Send a confirmation to customer@example.com",
+      "expected_tool": "email",
+      "expected_args": {"recipient": "customer@example.com"},
+      "expected_result_in_response": "email|sent",
+      "category": "email_send"
+    },
+    {
+      "case_id": "tool_email_002",
+      "user_input": "Email the order summary",
+      "expected_tool": "email",
+      "expected_args": {"subject_contains": "order|summary"},
+      "expected_result_in_response": "email|sent",
+      "category": "business_email"
+    },
+    {
+      "case_id": "tool_crm_001",
+      "user_input": "My name is Hassan Ali and my phone is 03001234567",
+      "expected_tool": "crm",
+      "expected_args": {"action": "update", "fields": {"name": "Hassan Ali", "phone": "03001234567"}},
+      "expected_result_in_response": "saved|updated",
+      "category": "crm_data_entry"
+    },
+    {
+      "case_id": "tool_crm_002",
+      "user_input": "Update my email to newemail@domain.pk",
+      "expected_tool": "crm",
+      "expected_args": {"action": "update", "fields": {"email": "newemail@domain.pk"}},
+      "expected_result_in_response": "saved|updated",
+      "category": "crm_update"
+    },
+    {
+      "case_id": "tool_none_001",
+      "user_input": "Hello, how are you?",
+      "expected_tool": null,
+      "expected_args": {},
+      "expected_result_in_response": "greeting|help",
+      "category": "no_tool_needed"
+    },
+    {
+      "case_id": "tool_none_002",
+      "user_input": "Tell me about your company.",
+      "expected_tool": null,
+      "expected_args": {},
+      "expected_result_in_response": "company|information",
+      "category": "general_info"
+    },
+    {
+      "case_id": "tool_calc_005",
+      "user_input": "What is 18 percent of 2500?",
+      "expected_tool": "calculator",
+      "expected_args": {"expression": "2500*0.18"},
+      "expected_result_in_response": "450",
+      "category": "percentages"
+    },
+    {
+      "case_id": "tool_calc_006",
+      "user_input": "Compute 45.5 plus 12.25.",
+      "expected_tool": "calculator",
+      "expected_args": {"expression": "45.5+12.25"},
+      "expected_result_in_response": "57.75",
+      "category": "decimals"
+    },
+    {
+      "case_id": "tool_calc_007",
+      "user_input": "What is 7 squared?",
+      "expected_tool": "calculator",
+      "expected_args": {"expression": "7^2"},
+      "expected_result_in_response": "49",
+      "category": "powers"
+    },
+    {
+      "case_id": "tool_calc_008",
+      "user_input": "Find the result of (20 + 5) * 4.",
+      "expected_tool": "calculator",
+      "expected_args": {"expression": "(20+5)*4"},
+      "expected_result_in_response": "100",
+      "category": "parentheses"
+    },
+    {
+      "case_id": "tool_calc_009",
+      "user_input": "What is 1000 minus 275?",
+      "expected_tool": "calculator",
+      "expected_args": {"expression": "1000-275"},
+      "expected_result_in_response": "725",
+      "category": "subtraction"
+    },
+    {
+      "case_id": "tool_calc_010",
+      "user_input": "Half of 84 is what?",
+      "expected_tool": "calculator",
+      "expected_args": {"expression": "84/2"},
+      "expected_result_in_response": "42",
+      "category": "fractions"
+    },
+    {
+      "case_id": "tool_cal_003",
+      "user_input": "What day of the week is tomorrow?",
+      "expected_tool": "calendar",
+      "expected_args": {},
+      "expected_result_in_response": "date|day",
+      "category": "date_inquiry"
+    },
+    {
+      "case_id": "tool_cal_004",
+      "user_input": "Is this weekend a business day?",
+      "expected_tool": "calendar",
+      "expected_args": {},
+      "expected_result_in_response": "date|event",
+      "category": "calendar_logic"
+    },
+    {
+      "case_id": "tool_cal_005",
+      "user_input": "What is the current month?",
+      "expected_tool": "calendar",
+      "expected_args": {},
+      "expected_result_in_response": "date|month",
+      "category": "date_inquiry"
+    },
+    {
+      "case_id": "tool_cal_006",
+      "user_input": "Check if there are any events on Friday.",
+      "expected_tool": "calendar",
+      "expected_args": {},
+      "expected_result_in_response": "event|date",
+      "category": "events_lookup"
+    },
+    {
+      "case_id": "tool_email_003",
+      "user_input": "Send a follow-up note to client@studio.pk",
+      "expected_tool": "email",
+      "expected_args": {"recipient": "client@studio.pk"},
+      "expected_result_in_response": "email|sent",
+      "category": "follow_up"
+    },
+    {
+      "case_id": "tool_email_004",
+      "user_input": "Email a quotation summary to manager@shop.pk",
+      "expected_tool": "email",
+      "expected_args": {"recipient": "manager@shop.pk"},
+      "expected_result_in_response": "email|sent",
+      "category": "quotation"
+    },
+    {
+      "case_id": "tool_email_005",
+      "user_input": "Please send the order confirmation to sales@company.pk",
+      "expected_tool": "email",
+      "expected_args": {"recipient": "sales@company.pk"},
+      "expected_result_in_response": "email|sent",
+      "category": "confirmation"
+    },
+    {
+      "case_id": "tool_email_006",
+      "user_input": "Notify accounts@company.pk about the payment status",
+      "expected_tool": "email",
+      "expected_args": {"recipient": "accounts@company.pk"},
+      "expected_result_in_response": "email|sent",
+      "category": "business_email"
+    },
+    {
+      "case_id": "tool_crm_003",
+      "user_input": "My shipping address changed to 44 River Road, Multan",
+      "expected_tool": "crm",
+      "expected_args": {"action": "update", "fields": {"shipping_address": "44 River Road, Multan"}},
+      "expected_result_in_response": "saved|updated",
+      "category": "crm_update"
+    },
+    {
+      "case_id": "tool_crm_004",
+      "user_input": "Update my name to Ayesha Noor and phone to 03009998877",
+      "expected_tool": "crm",
+      "expected_args": {"action": "update", "fields": {"name": "Ayesha Noor", "phone": "03009998877"}},
+      "expected_result_in_response": "saved|updated",
+      "category": "crm_data_entry"
+    },
+    {
+      "case_id": "tool_crm_005",
+      "user_input": "Please remember my email is a.noor@example.com",
+      "expected_tool": "crm",
+      "expected_args": {"action": "update", "fields": {"email": "a.noor@example.com"}},
+      "expected_result_in_response": "saved|updated",
+      "category": "crm_update"
+    },
+    {
+      "case_id": "tool_none_003",
+      "user_input": "Thanks for your help.",
+      "expected_tool": null,
+      "expected_args": {},
+      "expected_result_in_response": "help|closing",
+      "category": "no_tool_needed"
+    },
+    {
+      "case_id": "tool_none_004",
+      "user_input": "Can you repeat that?",
+      "expected_tool": null,
+      "expected_args": {},
+      "expected_result_in_response": "clarify|repeat",
+      "category": "clarification"
+    },
+    {
+      "case_id": "tool_none_005",
+      "user_input": "I just want to chat briefly before ordering.",
+      "expected_tool": null,
+      "expected_args": {},
+      "expected_result_in_response": "greeting|help",
+      "category": "general_info"
+    }
+  ]
+}

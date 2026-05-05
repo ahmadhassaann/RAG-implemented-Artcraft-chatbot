@@ -1,0 +1,47 @@
+Document ID: Doc51
+Category: Pricing & Payment Policies
+Title: Minimum Order Quantity (MOQ) Policy — Full Reference Guide
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+This document defines the Minimum Order Quantity (MOQ) policy for all product categories sold by Hole Sale Stationary Market (HSSM). MOQ ensures that wholesale pricing remains sustainable and that orders are processed efficiently.
+
+Why MOQ Exists:
+MOQ policies at HSSM are set to:
+1. Justify wholesale pricing margins
+2. Ensure cost-effective packaging and shipment
+3. Prevent single-item retail purchases through the wholesale channel
+4. Maintain stock integrity for all wholesale buyers
+
+MOQ By Product Category:
+
+| Category                         | MOQ            | Notes                          |
+|----------------------------------|----------------|-------------------------------|
+| Paper (A4, A3, Legal)            | 1 ream (500 sheets) or 1 box (5 reams) | Box preferred     |
+| Pens (ballpoint, gel)            | 1 box (12 or 24 per box)       | Per brand per type            |
+| Notebooks / Registers            | 6 units        | Per size/ruling               |
+| Ink Cartridges (OEM)             | 10 units       | Per SKU                       |
+| Toner Cartridges                 | 5 units        | Per SKU                       |
+| Laminators (machines)            | 2 units        | —                             |
+| Lamination Pouches               | 5 boxes        | Per thickness/size            |
+| Shredders                        | 2 units (small), 1 unit (industrial) | —         |
+| Calculators (basic)              | 12 units       | —                             |
+| Calculators (scientific)         | 6 units        | —                             |
+| USB Flash Drives (branded)       | 10 units       | —                             |
+| File Folders / Arch Lever Files  | 12 units       | Per color/type                |
+| Staplers                         | 12 units       | —                             |
+| Scissors / Cutters               | 12 units       | —                             |
+| Adhesives (glue sticks, tape)    | 1 display box  | —                             |
+| Envelopes                        | 1 box (50–500 pcs) | Per size                  |
+| Markers / Highlighters           | 1 display pack | —                             |
+
+Mixed Orders:
+Orders mixing categories are welcome, but MOQ must be met per individual SKU/category independently.
+
+Below-MOQ Requests:
+Requests below MOQ will not be processed at wholesale price. Retail-level pricing applies for below-MOQ purchases — typically 25–35% higher than wholesale rate.
+
+Exceptions:
+- New account trial orders: one-time waiver for 50% of MOQ is available on first order only. Requires account manager approval.
+- Seasonal clearance items: MOQ may be reduced temporarily. Check HSSM monthly circular.

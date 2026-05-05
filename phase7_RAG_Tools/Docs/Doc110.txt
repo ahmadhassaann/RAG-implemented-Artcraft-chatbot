@@ -1,0 +1,33 @@
+DOCUMENT 110 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Handling Corporate and Institutional Buyer Queries via Chatbot
+
+Corporate buyers and institutional procurement officers interact with our market differently from small retail shopkeepers. Their queries tend to be more formal, specification-driven, and compliance-oriented. A chatbot or voice agent serving this segment must adapt its communication style, provide more detailed technical information, and understand the institutional procurement process in Pakistan.
+
+Corporate buyer profile: Corporate buyers in Islamabad typically represent federal government ministries, semi-government organizations (WAPDA, PTCL, Pakistan Railways, PIA), multinational company offices, large NGO operations, and private sector corporations. They may be procurement officers, administrative officers, or executive assistants. Their primary concerns are price (for budget approval), specification accuracy (for technical approval), delivery reliability (for operational continuity), and documentation compliance (for audit and tax purposes).
+
+Common corporate buyer queries and chatbot responses:
+
+Query: "Can you provide a formal quotation for our stationery requirements?"
+Response: "Yes, we provide formal quotations on our company letterhead, valid for 30 days. Please send your requirement list to [email/WhatsApp] with your organization name, contact details, and delivery address. We will prepare a detailed quotation within 2 business days. For PPRA-regulated procurement, we can format the quotation per standard government RFQ requirements."
+
+Query: "Are you registered as a vendor with the government?"
+Response: "Yes, we are registered with several federal and provincial government departments for stationery supply. We can provide our NTN, STRN, and vendor registration documentation on request. We issue PPRA-compliant invoices and accept government payment by crossed cheque."
+
+Query: "What are your payment terms for corporate accounts?"
+Response: "For verified corporate accounts, we offer Net-30 payment terms after a brief credit assessment process. Government organizations typically pay by government cheque within 14-30 days of invoice. We accommodate the standard government payment cycle. Direct bank transfer and online payment are also accepted."
+
+Query: "Can you guarantee stock for our entire annual requirement?"
+Response: "For annual supply contracts, we can provide a commitment for standard stationery items (pens, paper, notebooks, filing products) subject to a volume commitment from your organization. Annual contract pricing locks in your rates for 12 months. We cannot guarantee availability for imported specialty items on the same terms, but we maintain priority allocation for annual contract customers. Shall I connect you with our institutional sales team to discuss an annual contract?"
+
+Query: "Do you supply at PPRA single-source pricing or do we need to go through competitive bidding?"
+Response: "For items below the PPRA single-source threshold (currently PKR 500,000 per year per category), procurement can typically be done directly with appropriate documentation. Above this threshold, competitive bidding is required. We participate in government tenders and can submit formal bids with full technical specifications. Please consult your procurement department for the applicable rules for your organization's size and sector."
+
+Q: How should the chatbot handle a corporate buyer who asks for a discount beyond what the standard tier system allows?
+A: Acknowledge the request professionally without committing to a specific rate: "For institutional bulk orders, our pricing is handled by our institutional sales team who can discuss customized rates based on your annual volume and specific product mix. Standard tiered pricing applies for direct orders, but annual contract pricing is negotiated separately and may be more favorable for large consistent volume. Can I connect you with our institutional sales manager?" This routes the negotiation to the appropriate human while maintaining professionalism.
+
+Q: Should the chatbot use formal or informal language with corporate buyers?
+A: Always use formal language with corporate buyers, even when they use informal language themselves. Corporate procurement interactions may be recorded or documented by the buyer's organization. Use full professional English (or formal Urdu where applicable), avoid colloquialisms, and provide information with specificity. A corporate buyer asking for "something to write on" should receive a response specifying paper types, GSM options, and brand availability — not a casual reply.
+
+Q: What documentation does a corporate buyer typically need from us that a regular retailer does not?
+A: Corporate and government buyers typically require: NTN verification letter, STRN certificate copy, bank account details on company letterhead for payment setup, quality certificates or brand authorization letters for specific branded products, sample products before bulk order commitment, and compliance with PPRA documentation requirements for government buyers. All of these can be provided — route the documentation request to the account manager who will coordinate with our compliance team.

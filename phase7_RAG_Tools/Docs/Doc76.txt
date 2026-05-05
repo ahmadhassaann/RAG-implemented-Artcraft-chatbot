@@ -1,0 +1,57 @@
+Document ID: Doc76
+Category: Customer Account Management
+Title: Dispute Resolution Process — Orders, Billing & Delivery Issues
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+HSSM is committed to resolving all buyer disputes fairly and quickly. This document defines the dispute categories, resolution process, timelines, and escalation paths.
+
+Dispute Categories:
+
+1. Wrong Product Delivered
+   - Contact: disputes@hssm.pk or WhatsApp within 48 hours
+   - Resolution: Replacement dispatched within 3 business days
+   - SLA: Fully resolved within 7 business days
+
+2. Short Delivery (Fewer Items Than Invoiced)
+   - Contact within 48 hours with delivery challan showing discrepancy
+   - HSSM warehouse audits picking records
+   - Resolution: Missing items dispatched or credit note issued
+   - SLA: Resolved within 5 business days
+
+3. Damaged Goods
+   - Photograph damage + contact HSSM within 24 hours of delivery
+   - Do not dispose of damaged goods until claim approved
+   - Resolution: Replacement or credit note
+   - SLA: Resolved within 7 business days
+
+4. Billing / Invoice Dispute
+   - Incorrect price on invoice, wrong GST applied, duplicate billing
+   - Contact: accounts@hssm.pk within 7 days of invoice date
+   - SLA: Corrected invoice issued within 3 business days
+
+5. Credit / Account Statement Dispute
+   - Believe payment recorded incorrectly or credit not applied
+   - Email statement with highlighted discrepancy to: accounts@hssm.pk
+   - SLA: Reconciled within 5 business days
+
+6. Service / Delivery SLA Dispute
+   - Delivery significantly delayed beyond committed timeframe
+   - Contact: support@hssm.pk with order ID
+   - SLA: Investigation completed within 3 business days; compensation assessed
+
+Escalation Path:
+Level 1: Customer Support Representative (via WhatsApp/email) — target resolution 48 hours
+Level 2: Account Manager — if Level 1 unresolved after 48 hours
+Level 3: Operations Manager — if Level 2 unresolved after 72 hours
+Level 4: Commercial Director — for disputes involving >PKR 100,000 or repeated issues
+
+HSSM Dispute Guarantee:
+HSSM guarantees a formal response to every dispute within 24 business hours. If no response within 24 hours, buyer receives a 2% credit note on disputed invoice amount as service recovery.
+
+Documentation to Submit with Any Dispute:
+- HSSM Order ID / Invoice Number
+- Photos (for product/damage disputes)
+- Delivery challan copy
+- Brief description of issue

@@ -1,0 +1,26 @@
+DOCUMENT 113 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Agent Performance Metrics and Quality Standards for Customer Service
+
+This document defines the key performance indicators (KPIs) and quality standards against which chatbot and human agent performance is measured in the wholesale stationery market customer service function. These metrics ensure consistent service quality, identify training needs, and provide the basis for continuous service improvement.
+
+Core customer service KPIs:
+
+First Contact Resolution (FCR) Rate: The percentage of customer queries resolved in a single interaction without requiring a follow-up contact or escalation. Target FCR rate is 75% for standard queries (pricing, availability, order status, basic account inquiries). Complaint-type queries have a lower FCR target of 50% as many require investigation. FCR is measured by logging whether a customer contacts us again within 48 hours on the same topic after an initial resolution.
+
+Average Handle Time (AHT): The average duration of a customer interaction from greeting to close. For voice calls, target AHT is 4-6 minutes for standard queries and 8-12 minutes for complaint handling. For WhatsApp interactions, target first response time is under 5 minutes during business hours. AHT above target may indicate agents need product knowledge improvement or script optimization. AHT below target may indicate premature call closure without full resolution.
+
+Customer Satisfaction Score (CSAT): Post-interaction survey sent via WhatsApp asking retailers to rate their experience from 1-5. Target CSAT average is 4.2 or above. Interactions scoring 2 or below are reviewed within 24 hours by the team leader. CSAT surveys are sent after 20% of all completed interactions, randomly selected, to avoid survey fatigue while maintaining statistically meaningful data.
+
+Escalation Rate: The percentage of chatbot interactions that require escalation to a human agent. Target escalation rate for the chatbot is under 25%. Escalation rates above 30% indicate the chatbot knowledge base needs expansion or the decision tree needs optimization. Very low escalation rates (under 10%) should be investigated — they may indicate the chatbot is not offering escalation appropriately in situations that warrant it.
+
+Accuracy Rate: The percentage of responses that are factually correct based on audit review. For pricing information, the target accuracy rate is 95% or above. Incorrect pricing information is the most damaging type of chatbot error as it creates financial disputes. Pricing information in the chatbot knowledge base must be reviewed and updated within 5 business days of every price revision.
+
+Q: How are chatbot responses audited for accuracy?
+A: A sample of 50 chatbot interactions per week is reviewed by the quality assurance team against the current knowledge base and price list. Interactions are flagged for review if they involve pricing, product specifications, policy explanations, or complaint handling. Flagged interactions where the chatbot provided incorrect information are used to update the knowledge base and improve the system. All pricing errors identified in the audit are corrected in the knowledge base within 24 hours.
+
+Q: What happens when an agent (human or AI) consistently performs below the KPI targets?
+A: For human agents, performance below target for two consecutive months triggers a coaching conversation with the team leader and a personalized improvement plan with a 30-day performance review checkpoint. Persistent underperformance after coaching leads to a formal performance improvement process. For the AI chatbot, consistent underperformance triggers a knowledge base audit and decision tree review by the implementation team. Specific failure patterns (for example, consistent inaccuracy on a particular product category) are addressed through targeted knowledge base updates.
+
+Q: Should these KPIs be shared with retailers?
+A: Our service commitment levels (response times, resolution timelines) are shared with retailers as part of our service standards documentation. The detailed internal KPI targets are not shared publicly but our commitment to timelines and quality is communicated. Retailers who experience service below our stated standards are encouraged to provide feedback through our complaint process, which serves as an additional quality monitoring mechanism beyond internal metrics.

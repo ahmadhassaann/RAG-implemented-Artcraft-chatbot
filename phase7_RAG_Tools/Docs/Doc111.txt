@@ -1,0 +1,22 @@
+DOCUMENT 111 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Chatbot Memory and Context Management: Handling Multi-Turn Conversations
+
+In customer service chatbot implementations, the ability to maintain context across multiple messages within a single conversation is critical for providing coherent, non-repetitive service. This document defines protocols for context management in multi-turn chatbot conversations for the wholesale stationery market.
+
+Context retention requirements: Within a single conversation session, the chatbot must retain: the customer's verified account number (once verified, should not ask again), the customer's name (use it naturally but not excessively), the products or topics already discussed in the conversation, any complaints or issues raised earlier in the session, and the communication preferences demonstrated (language, formality level, detail preference).
+
+Common context failures to avoid: Asking for the account number again after it has already been verified in the same session is the most frustrating context failure. Recommending a product the customer already said they do not need shows the chatbot is not listening. Failing to connect a new question to a previously mentioned context — for example, if a customer mentioned they are ordering for a school earlier in the conversation, and later asks for notebook recommendations, the chatbot should recommend school-appropriate notebooks without asking again why they need notebooks.
+
+Context handover to human agents: When a chatbot escalates to a human agent, the full conversation context must be transferred. The human agent should never need to ask the customer to repeat information already provided to the chatbot. The handover message from the chatbot to the human agent system should include: customer name and account number, summary of the conversation topic, current issue or request, customer's emotional state (calm, frustrated, urgent), and any commitments made by the chatbot during the session.
+
+Session timeout handling: If a conversation session has been inactive for 30 minutes, the chatbot should send a gentle check-in: "Kya aap abhi bhi hamare sath hain? Koi madad chahiye ho to bataein." (Are you still with us? Let us know if you need any assistance.) After 60 minutes of inactivity, the session is considered closed. If the customer returns after session closure, they are greeted as a fresh interaction but the chatbot can reference recent order history to re-establish context quickly.
+
+Q: How should the chatbot handle a customer who changes their mind mid-conversation?
+A: Accept the change gracefully without making the customer feel inconsistent: "Koi baat nahi, changes hoti rehti hain. To aap ab [new request] chahte hain — bilkul, main update karta hoon." (No problem, things change. So you now want [new request] — certainly, let me update that.) Maintain the updated information for the rest of the session and confirm the change in any order summary.
+
+Q: What if the customer provides contradictory information during a conversation?
+A: When a contradiction is detected (for example, a customer says they want 100 pens and later says they want 50 pens), gently clarify before finalizing: "Pehle aap ne 100 Reynolds pens mention kiye the, aur ab 50 keh rahay hain. Final quantity kya hogi?" (You mentioned 100 Reynolds pens earlier, and now you are saying 50. What will the final quantity be?) Always resolve contradictions by asking rather than assuming which information is correct.
+
+Q: Can the chatbot make reference to previous sessions (not just the current session) to personalize service?
+A: Yes, referencing recent order history from previous sessions enhances service quality significantly. Opening a session with "Aap ne pichle hafte Reynolds pens order kiye the — kya aaj woh hi dobara chahiye?" (You ordered Reynolds pens last week — would you like the same today?) demonstrates attentiveness and often triggers a repeat order quickly. This requires CRM integration that allows the chatbot to access the customer's 30-day order history. Reference to order history should feel helpful, not intrusive — use it to facilitate faster ordering, not to demonstrate surveillance.

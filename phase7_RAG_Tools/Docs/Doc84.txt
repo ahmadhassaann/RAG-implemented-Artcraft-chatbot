@@ -1,0 +1,52 @@
+Document ID: Doc84
+Category: Inventory & Stock
+Title: Slow-Moving & Dead Stock Management Policy
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+Managing slow-moving and dead stock is critical to maintaining warehouse efficiency and capital utilization. This document defines how HSSM identifies, manages, and liquidates slow-moving inventory — and how buyers can benefit from clearance pricing.
+
+Definition of Slow-Moving vs. Dead Stock:
+
+Slow-Moving Stock:
+- SKU has not met its minimum sales velocity target for 60+ consecutive days
+- Stock turn rate is below 1× per quarter
+- Examples: niche specialty items, discontinued brand variants, imported seasonal items that did not sell as forecast
+
+Dead Stock:
+- SKU has had zero sales activity for 90+ consecutive days
+- Considered non-moving and occupying valuable shelf space
+- May include: outdated models, superseded tech accessories, overstocked seasonal items post-season
+
+Identification Process:
+- HSSM WMS generates a "Slow Mover Alert" report every Monday
+- Items flagged for 3 consecutive weekly reports enter the "Clearance Pipeline"
+- Purchasing team reviews to determine: markdown, bundle, or liquidate decision
+
+Clearance Actions:
+
+1. Price Markdown (Phase 1 — 60 days slow-moving)
+   - Price reduced by 15–25% below standard wholesale
+   - Highlighted on HSSM portal as "Special Clearance Price"
+   - Featured in monthly clearance circular to all buyers
+
+2. Bundle Inclusion (Phase 2 — 90 days slow-moving)
+   - Slow mover paired with a fast mover as a bundle deal
+   - Bundle sold at attractive combined price
+   - Helps move slow stock while offering buyers added value
+
+3. Deep Clearance (Phase 3 — 120 days dead stock)
+   - Price reduced 35–50% below original wholesale
+   - "Final Stock — No Returns" labeling applied
+   - WhatsApp broadcast + portal banner for 7-day flash sale
+
+4. Liquidation / Donation (Phase 4 — 150+ days)
+   - Remaining dead stock may be sold to liquidators at cost or below
+   - Or donated to schools/NGOs (generates goodwill + tax deduction documentation)
+
+Buyer Opportunity:
+Clearance items are an excellent purchasing opportunity for buyers who can store items or sell non-time-sensitive products. No minimum order on clearance items (individual unit purchase permitted). No returns on clearance purchases.
+
+Clearance Circular:
+Published every 1st of month via: HSSM portal, WhatsApp broadcast, email. Buyers can request to be added to the clearance-only notification list.

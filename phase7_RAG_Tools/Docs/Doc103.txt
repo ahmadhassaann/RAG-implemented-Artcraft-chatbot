@@ -1,0 +1,38 @@
+DOCUMENT 103 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: New Retailer FAQs: First-Time Buyer Common Questions and Answers
+
+New retailers entering the wholesale stationery market for the first time bring a specific set of questions rooted in unfamiliarity with wholesale purchasing norms, our specific policies, and the stationery product landscape. This document compiles the most common first-time buyer questions and provides clear, welcoming answers designed to build confidence and trust from the first interaction.
+
+FAQ 1 — "I am new to running a stationery shop. What should I buy first?"
+Answer: Start with fast-moving consumables that every customer needs regardless of season: economy ball pens (Reynolds 045, blue and black), A4 copy paper (one box of 75 GSM IK Yellow), standard exercise books (100-page ruled, a dozen), HB pencils (one box of 100), basic correction fluid or tape, staplers and staple pins, and clear transparent folders. This opening mix of approximately PKR 8,000-12,000 covers the items 80% of walk-in customers need. Add specialty items (art supplies, premium pens, technology accessories) once you understand your specific customer base.
+
+FAQ 2 — "How do I know if a product will sell well in my area?"
+Answer: Your shop location is the strongest predictor. Near schools: stock more exercise books, pencils, colour pencils, geometry sets, and erasers. Near offices and government departments: stock A4 paper, binders, files, stamps, and premium pens. Near a university: stock scientific calculators, notebooks, highlighters, and correction products. Near a market or commercial area: stock OPP tape, rubber bands, registers, and invoice books. Your sales representative can advise on area-specific product mix based on what other retailers in your area are ordering.
+
+FAQ 3 — "What happens if products do not sell and I am stuck with stock?"
+Answer: Most core stationery items (pens, pencils, paper, notebooks) do not expire or go out of fashion — they simply sell more slowly in some months than others. Start with conservative quantities of any new product until you understand your demand. Clearance sales, bundle deals, and promotional pricing are tools to move slower stock. Our return policy allows return of unsold, unopened goods within 30 days for a 10% restocking fee as a safety net for overstocking mistakes.
+
+FAQ 4 — "Do I need to pay for everything upfront?"
+Answer: Yes for the first 3 months. All new accounts begin on advance payment terms where you pay before or at delivery. After 3 months of clean payment history, you can apply for credit terms that allow 15-30 days to pay after receiving goods. The advance payment period is standard and applies to all new accounts regardless of business size.
+
+FAQ 5 — "Can I visit the market to see products before ordering?"
+Answer: Absolutely — and we encourage it. Visiting our market in Raja Bazaar, Rawalpindi allows you to see the full product range, compare quality levels in person, and discuss your needs with our sales team face to face. No appointment is needed during business hours (Monday to Saturday 9:00 AM to 6:00 PM). Cash-and-carry purchases can be made immediately on your first visit without prior account registration.
+
+FAQ 6 — "What is the difference between wholesale and retail price and what margin should I expect?"
+Answer: Wholesale price is what you pay us. Retail price is what you charge your customers. The typical gross margin for a stationery retailer ranges from 25-45% depending on the product category. Economy commodities (local pens, exercise books) carry 20-30% margin. Premium imported products (Pilot pens, Faber-Castell) carry 35-50% margin. Specialty items (laminators, calculators) carry 25-35% margin. Your net profit after rent, utilities, and staff is typically 10-20% of retail sales for a well-managed small stationery shop.
+
+FAQ 7 — "Is GST included in your prices?"
+Answer: No. All listed wholesale prices are exclusive of GST. GST at the applicable rate (currently 18% for most stationery items) is added to the invoice. If you are not registered for GST, you pay GST as part of your cost of goods and factor it into your retail pricing. If you are GST-registered, you can claim the GST you pay us as input tax credit.
+
+FAQ 8 — "How quickly can I get my order after placing it?"
+Answer: For Zone 1 (Islamabad and Rawalpindi), orders confirmed before 3:00 PM are typically delivered the following business morning. For self-collection from our market, stock is available within 1-2 hours of order confirmation on weekdays.
+
+Q: How should the chatbot respond to a new retailer who seems overwhelmed by the number of products available?
+A: Use a reassuring, simplified approach: "Starting a new stationery shop can feel overwhelming with so many products to choose from, but most successful retailers start small and build their range gradually. Let me help you focus on the essentials for your area. Can you tell me where your shop is located and what type of customers you are expecting? I can suggest a focused opening stock list that gets you started without overcommitting your budget."
+
+Q: What should a new retailer know about seasonal timing that most agents forget to mention?
+A: The single most important timing fact for a new stationery retailer is that back-to-school season (late July to mid-September) can generate 3-4 months worth of sales in 6-8 weeks. A new retailer who opens their shop in June and builds their stock gradually may be caught completely understocked when the August rush hits. Agents should proactively mention the back-to-school season to any new retailer registering between May and July and recommend pre-stocking for the season even before they have established their normal sales velocity.
+
+Q: How should agents handle a new retailer who asks which competitor wholesale market is better to source from?
+A: Respond professionally without disparaging competitors: "I am not in a position to compare other markets objectively, but I am happy to tell you what makes our market the right choice for many retailers. We offer [key differentiators: tier pricing, loyalty program, delivery service, exclusive brands, 150-product knowledge base for the chatbot support system]. The best way to judge is to place a trial order and experience our service quality firsthand. Shall I help you get started?"

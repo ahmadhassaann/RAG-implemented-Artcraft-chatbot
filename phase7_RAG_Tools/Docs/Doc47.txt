@@ -1,0 +1,47 @@
+Document ID: Doc47
+Category: Printing & Tech Accessories
+Title: Thermal Printers, Label Printers & Barcode Printers Wholesale Guide
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+Thermal and label printers are essential for businesses running inventory, retail POS, logistics, or medical labeling. HSSM stocks a full range of thermal printing solutions for wholesale buyers.
+
+Thermal Printer Types:
+
+1. Direct Thermal Printers
+   - No ribbon required — heat activates thermal paper
+   - Used for: receipts, shipping labels, short-life labels
+   - Brands: Xprinter, Epson TM, Bixolon, Posiflex
+   - MOQ: 3 units | Price: PKR 8,000–25,000
+
+2. Thermal Transfer Printers
+   - Uses ribbon + thermal paper/polyester labels
+   - Produces durable, long-lasting labels (not fade-prone)
+   - Used for: product labels, asset tags, outdoor labels
+   - Brands: Zebra, Honeywell, TSC, Godex
+   - MOQ: 2 units | Price: PKR 25,000–150,000
+
+3. Barcode Label Printers
+   - Prints 1D barcodes (Code 128, EAN-13) and 2D (QR, DataMatrix)
+   - Width options: 2", 4" (most common), 6"
+   - Desktop vs. industrial models
+   - MOQ: 2 units
+
+4. POS Receipt Printers
+   - 80mm thermal paper roll printers for cashier/billing counters
+   - USB, Bluetooth, Serial, Ethernet interfaces
+   - Brands: Xprinter, HPRT, Rongta, Epson TM-T20/T88
+   - MOQ: 5 units
+
+Thermal Paper & Ribbons (Consumables):
+- Thermal paper rolls: 57mm × 40m, 80mm × 80m (standard POS sizes)
+- Thermal transfer ribbons: wax, wax-resin, full resin types
+- Label rolls (blank): white, silver, polyester, removable adhesive
+- MOQ on consumables: 1 carton (typically 50 rolls)
+
+Software Compatibility:
+Thermal printers supported by Bartender, ZPL, TSPL, ESC/POS command sets. Driver CDs included. HSSM can pre-configure printers for specific POS software on request.
+
+After-Sales:
+1-year warranty on hardware. Consumables are non-returnable once opened.

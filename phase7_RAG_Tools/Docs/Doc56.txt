@@ -1,0 +1,55 @@
+Document ID: Doc56
+Category: Pricing & Payment Policies
+Title: Quotation, Pro-Forma Invoice & Purchase Order Process
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+This document explains the formal procurement workflow from quotation request through to confirmed order — important for buyers who need internal approval processes before purchasing.
+
+Step 1: Request for Quotation (RFQ)
+Buyers can submit RFQs through:
+- HSSM Customer Portal (portal.hssm.pk)
+- WhatsApp Business: 0300-XXXXXXX
+- Email: sales@hssm.pk (subject line: "RFQ – [Your Business Name]")
+- Walk-in at HSSM counter (form available at reception)
+
+RFQ should include:
+- Product name / SKU (if known)
+- Quantity required
+- Delivery location (city/area)
+- Required delivery date
+- Special specifications (if any)
+
+Response Time:
+- Standard RFQ: responded within 4 business hours
+- Large/complex RFQ (50+ SKUs): responded within 1 business day
+
+Step 2: Quotation / Pro-Forma Invoice Issued
+HSSM issues a formal Quotation or Pro-Forma Invoice (PI) with:
+- Itemized list of products and quantities
+- Unit price and total price (GST inclusive or exclusive, as specified)
+- Validity period (standard: 7 days from date of issue)
+- Payment terms applicable to buyer's account
+- Estimated delivery date
+
+Step 3: Purchase Order (PO) Submission
+Buyers with formal procurement systems may submit a PO referencing the HSSM quotation number. HSSM accepts:
+- PDF/scanned POs via email
+- Stamped & signed POs on company letterhead
+- Electronic POs via HSSM portal
+
+PO Matching:
+HSSM will match PO items to the quotation. Any discrepancy is communicated within 2 hours for resolution.
+
+Step 4: Order Confirmation
+Upon payment (or credit approval), HSSM issues an Order Confirmation with:
+- HSSM Order ID
+- Confirmed items, quantities, prices
+- Expected dispatch and delivery dates
+
+Step 5: Dispatch & Invoice
+Tax Invoice issued at time of dispatch. Delivery challan accompanies shipment for goods receipt verification.
+
+Amendment Policy:
+Orders can be amended (item/quantity changes) within 2 hours of confirmation — after that, amendments may attract a restocking fee.

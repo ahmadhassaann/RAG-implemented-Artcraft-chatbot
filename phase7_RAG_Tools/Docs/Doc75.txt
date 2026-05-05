@@ -1,0 +1,44 @@
+Document ID: Doc75
+Category: Customer Account Management
+Title: Account Upgrade & Downgrade Policy
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+Account tiers at HSSM are dynamic and reflect the current trading relationship. This document explains how upgrades, downgrades, and tier reviews work.
+
+Automatic Tier Upgrades:
+HSSM reviews purchase data quarterly (January, April, July, October). If a buyer's trailing 12-month purchase total crosses an upgrade threshold, the account is automatically upgraded to the next tier.
+
+Upgrade Notification:
+- Buyer receives WhatsApp message + email: "Congratulations! Your account has been upgraded to [Tier]."
+- New benefits apply from the date of notification
+- Portal reflects new tier immediately
+
+Fast-Track Upgrade Requests:
+If a buyer believes their spend qualifies for a higher tier mid-quarter, they may:
+1. Contact account manager or email: tiers@hssm.pk
+2. Request manual tier review with purchase data
+3. HSSM reviews within 5 business days
+4. If threshold met: upgrade applied immediately
+5. If not met: account manager advises on purchase gap to reach next tier
+
+Tier Downgrade Policy:
+Downgrades occur when a buyer's trailing 12-month spend drops below the minimum threshold for their current tier.
+
+Downgrade Process:
+1. HSSM sends warning email 60 days before potential downgrade
+2. Buyer has 60 days to restore purchase volume to retain tier
+3. If volume not restored: downgrade applied at next quarterly review
+4. Existing credit lines may be reduced proportionally
+
+Note: Credit limits are never reduced with less than 14 days notice. Outstanding credit invoices under previous tier terms continue to be honored.
+
+New Business Growth Exception:
+Businesses less than 12 months into their HSSM relationship are evaluated on a pro-rated annual spend basis. HSSM account manager may recommend tier status based on growth trajectory.
+
+Tier Status During Disputes:
+If a buyer account is under active dispute (billing or delivery), tier review is paused until dispute resolution. Tier benefits continue uninterrupted during dispute investigation.
+
+Platinum & Key Account Manual Review:
+These top tiers are reviewed personally by HSSM's Commercial Director. Upgrades to Platinum and Key Account may involve an in-person business review meeting.

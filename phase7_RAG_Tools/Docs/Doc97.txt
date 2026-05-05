@@ -1,0 +1,22 @@
+DOCUMENT 97 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Voice Agent Escalation Triggers: When to Transfer to a Human Agent
+
+Knowing when to escalate a conversation from an automated chatbot or voice agent to a human agent is critical for customer satisfaction. Escalating too readily wastes human agent capacity. Failing to escalate when needed damages the customer relationship and can create serious commercial problems. This document defines the specific escalation triggers for our market's automated agent system.
+
+Mandatory immediate escalation triggers (escalate without attempting resolution): The customer explicitly requests to speak with a human agent — always honor this request without resistance. The customer expresses anger, frustration, or distress at an elevated level — do not attempt to de-escalate through continued automation. The inquiry involves a formal complaint about a specific staff member — route to management. The inquiry involves a legal, financial dispute, or formal non-payment claim above PKR 10,000 — route to accounts management. The customer is asking about a previous complaint that was not resolved — route to the account manager with the complaint reference.
+
+High-priority escalation triggers (attempt one resolution cycle, then escalate if unresolved): Order not received but showing Delivered status. Customer claims an incorrect charge on their invoice. Customer wants to discuss credit limit increase for a large upcoming order. Customer is requesting a custom product or service not listed in standard catalog. Customer reports a defective product that was supplied in a large institutional order. Customer is disputing a restocking fee that was applied to a return.
+
+Standard escalation triggers (attempt full resolution with chatbot, escalate if unresolved after two exchanges): Customer requesting information about a specific product not in chatbot knowledge base. Customer wanting to understand why their tier discount has not been applied. Customer asking about custom printing turnaround times for a specific order. Customer requesting account statement details beyond what the portal provides.
+
+Escalation handover protocol: when escalating, the chatbot or voice agent must provide the human agent with a handover summary including: customer name and account number, reason for contact, summary of what has been discussed so far, and the customer's current emotional state (calm, frustrated, upset). This prevents the customer from having to repeat themselves, which is a major escalation aggravator.
+
+Q: What should the agent say when transferring to a human?
+A: "Main aap ko hamare specialist agent se connect kar raha hoon jo is maslay mein best madad kar sakta hai. Please thori dair hold karein." (I am connecting you to our specialist agent who can best help with this matter. Please hold for a moment.) In English: "I'm connecting you with one of our specialists who will be best able to assist you with this. Please hold for just a moment." Never say "I don't know" as a reason for transfer — frame it as the customer deserving specialist attention.
+
+Q: What is the maximum wait time before an escalated call should be answered by a human?
+A: The target maximum hold time for an escalated call is 3 minutes during business hours. If no human agent is available within 3 minutes, the automated system should offer a callback option: "Hamare tamam agents abhi busy hain. Main aap ka number note kar leta hoon aur ek agent 15-30 minute mein call kare ga. Kya yeh theek hai?" (All our agents are currently busy. Let me note your number and an agent will call back within 15-30 minutes. Is that okay?)
+
+Q: Should the chatbot attempt to resolve a complaint before escalating?
+A: Only attempt to resolve complaints that fall within the chatbot's confirmed resolution authority (wrong item — initiate replacement; damaged goods — initiate claim; standard returns — initiate RMA). For complaints involving compensation requests, non-standard situations, or any scenario requiring judgment beyond policy, escalate immediately rather than attempting resolution. Attempted resolution by a chatbot on a complex complaint often makes the situation worse, not better.

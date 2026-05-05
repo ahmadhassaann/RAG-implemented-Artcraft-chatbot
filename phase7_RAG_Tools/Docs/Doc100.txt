@@ -1,0 +1,24 @@
+DOCUMENT 100 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: After-Hours Support: What Happens When Agents Are Offline
+
+Retailers frequently need to contact the market outside standard business hours for urgent queries, time-sensitive order placements, and delivery concerns. Our after-hours support system ensures that retailers are never entirely without recourse outside the 9:00 AM to 6:00 PM Monday-Saturday operating window, while managing the practical limitations of a business that cannot staff full 24/7 human support.
+
+After-hours ordering: Orders placed via WhatsApp or the customer portal after 6:00 PM or on Sundays are queued and processed first thing the following business morning. These orders are timestamped at receipt time, so a Sunday evening order placed at 9:00 PM is processed before a Monday morning order placed at 8:55 AM. Retailers who place urgent orders after hours should note in the order comments "Urgent — please process first thing in the morning." This flag is visible to the morning order team.
+
+Automated chatbot support: The chatbot system operates 24/7 and can handle common queries including product availability checks (based on last-known stock status), pricing inquiries (based on the current knowledge base), order status checks (for orders where status is already logged in the system), account balance and invoice downloads (via portal integration), and return initiation (initiating an RMA request that is confirmed next business day).
+
+Emergency duty manager contact: A duty manager is available for genuine emergencies outside business hours. Genuine emergencies include a large confirmed delivery that has completely failed to arrive without any notification, a system error that is preventing an urgent institutional order from being placed, or a serious quality or safety issue with a delivered product. The duty manager number is provided to Gold and Platinum tier retailers on their account welcome documentation. Standard and Silver tier retailers with genuine emergencies can contact their account manager who will route the call appropriately.
+
+Sunday operations: The market is closed on Sundays. No deliveries are made on Sundays. Orders placed Sunday are processed Monday morning. The chatbot and portal are operational on Sundays for self-service queries and order placement. Urgent delivery needs that arise on a Sunday for Monday morning (for example, a retailer running out of a critical product over the weekend) should be planned for a Saturday order rather than a Sunday emergency.
+
+Public holiday operations: Full market closure applies on national public holidays (Independence Day August 14, Defence Day September 6, Iqbal Day November 9, Pakistan Day March 23, Quaid-e-Azam Day December 25). Eid holidays result in 2-3 day market closure. Holiday closure notices are communicated 5-7 days in advance via WhatsApp to all registered retailers. Orders placed before public holiday closures should account for the closure in delivery timing expectations.
+
+Q: If I send a WhatsApp message after hours, will someone read it that evening?
+A: No. After-hours WhatsApp messages to the order line are not monitored in real time. They are read and processed when the order team starts the following business day. For truly urgent after-hours matters requiring human attention, use the duty manager line (Gold and Platinum tier) or contact your account manager's personal number (for matters they have indicated are acceptable to contact on). The chatbot can handle most informational queries at any hour.
+
+Q: Can I use the portal to cancel an order I placed after hours before it is processed in the morning?
+A: Yes. Orders that have not yet moved to Picked status can be cancelled through the portal. An after-hours order placed at 9:00 PM will be in Confirmed status until the morning team starts processing. Cancellation before the morning processing starts is possible through the portal by clicking Cancel Order on the order detail page. Once the order status moves to Picked (typically between 9:00-11:00 AM on business days), cancellation requires a phone call to the order line.
+
+Q: What happens if I have a product delivery arriving from a courier on a Sunday?
+A: Courier deliveries from TCS and Leopards operate on their own schedules and may deliver on Saturdays. Sunday courier delivery depends on the specific courier service level used. We do not control courier operating days. If a courier attempts delivery when your shop is closed (common for shops closed on Sundays or for Jummah midday on Fridays), the courier will attempt redelivery the next business day or you can arrange collection from the courier hub using the tracking number provided.

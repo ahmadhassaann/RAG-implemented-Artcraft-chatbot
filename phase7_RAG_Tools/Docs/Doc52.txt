@@ -1,0 +1,50 @@
+Document ID: Doc52
+Category: Pricing & Payment Policies
+Title: Wholesale Discount Slab Structure — Volume-Based Pricing Guide
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+HSSM operates a volume-based discount slab system. As purchase quantity increases, buyers benefit from progressively higher discount percentages off the standard wholesale list price. This document explains the slab tiers, how they apply, and how they interact with account-level tiers.
+
+Standard Discount Slab System:
+
+Slab 1 — Entry Wholesale (MOQ to 2× MOQ)
+- Discount: List price (0% additional discount)
+- Applicable to: all verified wholesale accounts
+- Payment terms: advance payment only
+
+Slab 2 — Volume Buyer (3× to 10× MOQ)
+- Discount: 7% off list wholesale price
+- Applicable to: Silver and above accounts
+- Payment terms: advance or 7-day credit (Silver+)
+
+Slab 3 — Bulk Buyer (11× to 25× MOQ)
+- Discount: 14% off list wholesale price
+- Applicable to: Gold and above accounts
+- Payment terms: 15-day credit available
+
+Slab 4 — High-Volume Buyer (26× to 50× MOQ)
+- Discount: 20% off list wholesale price
+- Applicable to: Platinum accounts
+- Payment terms: 30-day credit available
+
+Slab 5 — Strategic Buyer (50×+ MOQ)
+- Discount: 25%–30% off list wholesale price (negotiated)
+- Applicable to: Platinum Elite / Key Accounts
+- Payment terms: 45-day credit + assigned key account manager
+
+Rules & Notes:
+1. Discounts are per-order, per-SKU — mixing products does not aggregate quantities.
+2. Slabs apply to the specific SKU quantity ordered, not total order value.
+3. Slab discounts cannot be combined with promotional or seasonal discounts (the higher discount applies).
+4. Discount slabs are reviewed quarterly by HSSM management. Rates subject to change.
+5. Spot shortages: if a SKU is in short supply, Slab 4/5 pricing may be suspended temporarily.
+
+How to Confirm Your Applicable Slab:
+Check your HSSM customer portal or ask your account manager. Portal shows real-time pricing as you add items to cart.
+
+Example Calculation:
+Product: A4 Paper Box (5 reams), List Price = PKR 1,200/box
+Order quantity = 30 boxes → Slab 3 (14% off) → PKR 1,200 × 0.86 = PKR 1,032/box
+Total order = PKR 30,960 (saving PKR 5,040 vs. list)

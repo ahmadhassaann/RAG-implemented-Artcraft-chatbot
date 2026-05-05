@@ -1,0 +1,48 @@
+Document ID: Doc87
+Category: Inventory & Stock
+Title: New Product Additions & Catalog Expansion Policy
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+HSSM continuously expands its product catalog based on market demand, buyer requests, and supplier partnerships. This document describes how new products are added to HSSM's inventory, how buyers are notified, and how they can influence what HSSM stocks.
+
+Product Addition Triggers:
+
+1. Buyer Demand Request (Most Common)
+   - Buyers request a product HSSM does not currently stock
+   - Logged in HSSM product request system
+   - If 3+ different buyers request same product → procurement team evaluates for addition
+   - Response to requesting buyer within 10 business days
+
+2. Supplier / Brand Partnership
+   - New supplier approaches HSSM with product line
+   - HSSM procurement team evaluates: pricing, quality, demand potential, warranty support
+   - Sample testing conducted before commercial listing
+
+3. Market Intelligence
+   - HSSM sales team monitors competitor stationery markets
+   - Tracks trending products in Pakistan office/school supply segment
+   - Fast-follower strategy: if a product gains traction in market, HSSM adds within 30–60 days
+
+4. Seasonal Expansion
+   - Temporary seasonal SKUs added for specific seasons (e.g., exam-specific supplies, festive gift packs)
+   - These are marked as "Limited Season Stock" in portal
+
+New Product Listing Process:
+1. Procurement approval → supplier negotiation → sample quality check
+2. SKU code created in WMS → pricing set → stock photographed
+3. Product listed on HSSM portal with full description, specifications, compatibility (if applicable)
+4. Minimum initial stock ordered (typically 2–3 months projected demand)
+
+Buyer Notification for New Products:
+- "New Arrivals" section on HSSM portal (updated weekly)
+- Monthly new product email newsletter to all active accounts
+- WhatsApp broadcast for high-demand new arrivals
+- Platinum/Key Account: personal call from account manager for relevant new products
+
+Pre-Launch Pricing:
+New products are often listed at an introductory price for the first 30 days. Buyers who pre-order during this window lock in the introductory price.
+
+How to Request a Product:
+Portal → Product Requests → Submit Request (include: product name, brand, model, why you need it, estimated monthly quantity). Requests reviewed weekly by procurement team.

@@ -1,0 +1,28 @@
+DOCUMENT 105 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Dispute Escalation Matrix: Who Handles What Level of Complaint
+
+The dispute escalation matrix defines precisely which role handles which type of complaint at what stage. A clear escalation matrix prevents complaints from falling through the cracks, ensures the right level of authority is applied to each situation, and gives retailers confidence that their issues will be addressed by someone with the power to resolve them.
+
+Level 1 — Chatbot or Voice Agent (automated or frontline): Handles routine informational queries, standard order placements, basic order status checks, standard FAQ responses, return initiation (issuing RMA numbers), and basic delivery status updates. Resolution authority: can confirm information, initiate standard processes, and provide estimated timelines. Cannot approve exceptions, override policies, or authorize compensation.
+
+Level 2 — Account Manager (first human escalation): Handles all issues that the chatbot cannot resolve, any complaint involving judgment beyond standard policy, delivery disputes where the status is unclear, invoice discrepancy investigations, return approval beyond standard criteria, credit account inquiries, and any customer who explicitly requests a human agent. Resolution authority: can approve standard returns, resolve invoice discrepancies up to PKR 5,000, authorize one-time delivery waivers, and expedite orders within standard operational capability. Cannot approve credit limit increases beyond PKR 10,000 increment, authorize financial compensation, or modify contract terms.
+
+Level 3 — Senior Account Manager or Operations Manager: Handles escalations from Level 2 where the account manager cannot resolve within their authority, complex delivery failures involving multiple orders or significant financial impact, institutional client disputes, complaints about account manager conduct, and disputes involving credit terms, credit limits, or payment settlements above PKR 20,000. Resolution authority: full resolution authority for operational matters, can authorize credit notes up to PKR 25,000, can modify standard policy with documented justification, and can authorize credit limit increases up to PKR 50,000 increment.
+
+Level 4 — Market Management (Director level): Handles formal written complaints, legal threats or notices, disputes involving amounts above PKR 50,000, fraud investigations, media or regulatory inquiries, and any matter that sets a precedent for policy change. Resolution authority: full authority including policy exceptions, financial settlements, account termination decisions, and vendor or supplier dispute resolution.
+
+Escalation timeline expectations:
+Level 1 to Level 2: immediate (within the same call or within 2 hours for non-urgent matters)
+Level 2 to Level 3: within 4 business hours for urgent matters, 1 business day for non-urgent
+Level 3 to Level 4: within 1 business day for urgent matters, 3 business days for non-urgent
+Resolution commitment at each level: Level 2 resolves 80% of escalated matters. Level 3 resolves 18%. Level 4 handles the remaining 2% of complex disputes.
+
+Q: What happens if a complaint sits at one level without resolution for longer than the timeline commitment?
+A: Any complaint that exceeds its resolution timeline automatically triggers a supervisor review flag in the CRM system. The retailer is contacted proactively with a status update and revised resolution estimate. Complaints that exceed their timeline twice are escalated one level automatically without requiring the retailer to request escalation. This auto-escalation safety net ensures no complaint is forgotten due to workload or oversight.
+
+Q: Can a retailer skip levels and go directly to Level 4 management?
+A: Retailers are not formally prevented from contacting market management directly. The escalation matrix is a guidance framework, not a barrier. However, market management will typically redirect routine matters to the appropriate level for efficient handling while remaining accessible for genuinely serious concerns. A retailer who escalates a minor invoice discrepancy to Level 4 management will receive a professional response but will be informed that their account manager can resolve this faster.
+
+Q: How are escalation interactions documented for quality review?
+A: Every escalation is logged in the CRM system with: the date and time of escalation, the escalating agent's name, the receiving agent's name, the reason for escalation, the action taken at each level, the resolution outcome, and the resolution timeline. This documentation serves three purposes: complaint resolution quality audit, training material for agent development, and evidence in the event of a formal dispute. Retailer access to their own complaint history can be requested through the account manager.

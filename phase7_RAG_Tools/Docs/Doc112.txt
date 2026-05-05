@@ -1,0 +1,31 @@
+DOCUMENT 112 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Complaint Resolution Scripts: Word-for-Word Templates for Common Scenarios
+
+This document provides verbatim scripts for the five most common complaint scenarios faced by agents in the wholesale stationery market. These scripts are designed for both human agents who benefit from guided language and AI voice agents that require explicit response templates. Scripts are provided in both English and Roman Urdu.
+
+SCENARIO 1 — WRONG ITEM DELIVERED:
+English: "I sincerely apologize for this error — receiving the wrong item is genuinely inconvenient and I understand your frustration. Let me resolve this right away. I am raising a priority replacement request for [correct item] which will be dispatched to you within [1-2] business days at no charge. Our team will also arrange collection of the wrong item from your shop — you do not need to bring it to us. You will receive a WhatsApp confirmation within 2 hours. Is there anything else you need while I have you on the line?"
+Roman Urdu: "Main dil se maafi chahta hoon — yeh hamaari galti hai aur main chahta hoon ke yeh foran theek ho. Main abhi [sahi item] ka priority replacement request raise kar raha hoon jo [1-2] business days mein aap tak pahunchega bilkul free. Galat item bhi hamare delivery team collect kar legi — aap ko market nahi aana. 2 ghante mein WhatsApp confirmation aayegi. Koi aur zaroorat hai?"
+
+SCENARIO 2 — DELIVERY NOT RECEIVED (SHOWING AS DELIVERED):
+English: "I understand this is concerning and I take it seriously. Our system shows the delivery as completed, but what matters is that you have not received your goods — and I need to resolve that. I am investigating this now by checking with our delivery team. I will contact you back within 2 hours with a clear update. If our investigation confirms you did not receive the delivery, a replacement will be dispatched immediately. Please do not worry — you will not be left without your goods or your money."
+Roman Urdu: "Yeh zaroor confusing aur frustrating hoga. Hamare system mein delivered show ho raha hai lekin aap ko maal nahi mila — yeh main zaroor investigate karta hoon. Main abhi delivery team se check karta hoon aur 2 ghante mein aap ko update deta hoon. Agar confirm ho gaya ke delivery nahi aayi, foran replacement bheja jayega. Aap ko na maal ki fikr karni hai na paise ki."
+
+SCENARIO 3 — DAMAGED GOODS RECEIVED:
+English: "I am sorry to hear your goods arrived damaged — that should not happen and I want to make it right. Please send me clear photographs of the damaged items showing the extent of the damage and include the invoice number in your message. Send to [WhatsApp number]. Our claims team will review within 24 hours and arrange replacement of all confirmed damaged items at no charge to you. For the photographs — the more clearly the damage is shown, the faster we can process your claim."
+Roman Urdu: "Yeh sunke afsos hua — maal ko damage ho ke nahi aana chahiye tha. Kya aap damaged items ki clear photos send kar saktay hain jis mein damage clearly dikh raha ho, saath mein invoice number? [WhatsApp number] pe bhejein. Hamaari claims team 24 ghante mein review karegi aur jo confirmed damaged items hain unka replacement bilkul free bheja jayega. Photos jitni clear hongi, utni jaldi claim process hogi."
+
+SCENARIO 4 — PRICE DISCREPANCY ON INVOICE:
+English: "Thank you for flagging this — invoice accuracy is very important to us. Let me look at your invoice right now. [After reviewing] I can see [the discrepancy / the correct pricing]. [If our error:] You are right, this is our error and I am issuing a corrected invoice immediately with a credit note for the difference. [If correctly charged:] The price on your invoice reflects [reason — price revision / tier pricing / etc.]. Let me explain how this amount was calculated."
+Roman Urdu: "Shukriya ke aap ne bataya — invoice mein galti nahi honi chahiye. Main abhi aap ka invoice check karta hoon. [After reviewing] [If our error:] Aap bilkul sahi hain, yeh hamaari galti hai — main abhi corrected invoice aur credit note issue kar raha hoon. [If correct:] Is amount ki wajah [reason] hai. Main explain karta hoon yeh kaise calculate hua."
+
+SCENARIO 5 — EXTENDED DELIVERY DELAY (MORE THAN 3 DAYS LATE):
+English: "I sincerely apologize for this delay — three days beyond the expected date is unacceptable and I understand this has caused you real difficulty. Let me find out exactly where your order is right now. [After checking:] Your order is currently [status/location]. I am escalating this to our logistics manager right now to ensure your delivery happens today. You will receive a confirmed delivery window by [time]. If delivery does not happen by end of today, I will arrange emergency delivery first thing tomorrow morning and credit your account for the inconvenience."
+Roman Urdu: "Teen din late — yeh bilkul acceptable nahi aur main samajhta hoon ke aap ko kitni takleef hui hogi. Main abhi aap ka order check karta hoon. [After checking:] Aap ka order [status] hai. Main abhi logistics manager ko escalate kar raha hoon. Aap ko [time] tak confirmed delivery window milegi. Aaj delivery nahi aayi to kal subah emergency delivery aur account credit guarantee hai."
+
+Q: Should agents memorize these scripts word for word?
+A: These scripts serve as starting templates, not rigid scripts. The key messages — the apology, the specific resolution action, and the timeline — must be communicated clearly in every scenario. The exact wording should be adapted naturally to the conversation flow. A robotic, word-for-word script delivery sounds insincere. Use the script as the structure and deliver it in your natural voice.
+
+Q: What if the situation does not exactly match one of these five scenarios?
+A: Apply the underlying principles from the nearest matching script: (1) acknowledge and empathize first, (2) state clearly what action you are taking, (3) give a specific timeline, and (4) offer an assurance of resolution. These four elements apply to virtually every complaint scenario regardless of the specific details.

@@ -1,0 +1,52 @@
+Document ID: Doc67
+Category: Ordering & Logistics
+Title: Delivery Failure, Rejected Shipment & Return-to-Origin Policy
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+When deliveries fail or are rejected by the buyer, a clear process governs what happens next. This document defines HSSM's Return-to-Origin (RTO) process and associated costs.
+
+Common Reasons for Delivery Failure:
+
+1. Buyer Not Available / Shop Closed
+   - Courier attempts delivery up to 2 times
+   - Second attempt the next business day
+   - After 2 failures: parcel held at courier hub for up to 5 business days
+
+2. Wrong Address Provided by Buyer
+   - HSSM contacts buyer to clarify address
+   - Redelivery arranged — PKR 200–500 re-routing fee applied
+   - If address unresolvable: RTO initiated
+
+3. Buyer Refuses Delivery
+   - Voluntary rejection (buyer changed mind): order subject to 15% restocking fee + full freight (both-way) charged
+   - Rejection due to wrong item (HSSM error): no charge, replacement dispatched at HSSM cost
+
+4. Parcel Damaged in Transit (at delivery point)
+   - Buyer should reject damaged parcels and note on delivery receipt
+   - HSSM to be informed immediately
+   - New shipment dispatched within 3 business days upon damage claim approval
+
+Return-to-Origin (RTO) Process:
+When a parcel is returned to HSSM:
+1. HSSM warehouse receives and inspects returned goods
+2. Condition of returned goods assessed (saleable vs. damaged)
+3. Buyer account credited (if payment already made) minus:
+   - Round-trip freight cost
+   - Restocking fee (if applicable)
+   - Any handling charges
+
+RTO Timeline:
+- HSSM receives RTO parcel: 3–10 business days after failed delivery
+- Inspection: 2 business days
+- Credit note issued: 5 business days post-inspection
+
+Preventing Delivery Failures:
+- Provide mobile number of person present at delivery address
+- Ensure address includes floor/shop number, landmark
+- Inform HSSM of any schedule where business is closed (e.g., holidays)
+- Update delivery address in HSSM portal before placing order
+
+Multiple Shipment Orders:
+Large orders may be split into multiple shipments. Buyer will receive separate tracking for each part-shipment. Partial delivery is not grounds for full order rejection.

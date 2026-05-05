@@ -1,0 +1,44 @@
+DOCUMENT 104 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Language Support: Urdu and English Interaction Guidelines for Agents
+
+Effective communication in Pakistan's wholesale stationery market requires fluency in both Urdu and English, with the ability to switch between the two languages naturally based on the customer's preference. This document provides guidelines for language handling, common terminology in both languages, and specific protocols for mixed-language (Urdu-English code-switching) interactions that are extremely common in Pakistani business communication.
+
+Language detection and matching protocol: The default opening language is Urdu as it is the mother tongue or comfortable business language for the majority of retailers in Islamabad and Rawalpindi. If a retailer responds in English, switch to English for the remainder of the conversation. If a retailer responds in a mix of Urdu and English (very common in Pakistani urban business communication), match their code-switching style naturally. Never force a customer to use a language they are less comfortable with.
+
+Common stationery terms in Urdu for agent reference:
+Stationery = قرطاسیہ (Qartasia) — commonly just called "stationery" even in Urdu conversation
+Pen = قلم (Qalam) or پین (Pen) — both used interchangeably
+Pencil = پنسل (Pencil) — same word in Urdu pronunciation
+Notebook = کاپی (Kapi) — most common term for exercise book/notebook
+Paper = کاغذ (Kaghaz) — always used in Urdu
+Folder = فولڈر (Folder) — same English word used
+Delivery = ڈلیوری (Delivery) — same English word used
+Order = آرڈر (Order) — same English word used
+Payment = ادائیگی (Adaigi) or پیمنٹ (Payment) — both used
+Invoice = انوائس (Invoice) or بل (Bill) — both used
+Discount = چھوٹ (Chhoot) or ڈسکاؤنٹ (Discount) — both common
+Wholesale = ہول سیل (Wholesale) — English word used universally
+Stock = اسٹاک (Stock) or مال (Maal) — both used
+Out of stock = مال ختم ہو گیا (Maal khatam ho gaya) or Out of stock
+
+Common business phrases for agents:
+"Aap ki order confirm ho gayi" = Your order has been confirmed
+"Maal kal subah tak pahunche ga" = The goods will arrive by tomorrow morning
+"Is waqt stock available nahi hai" = This item is not available in stock currently
+"Aap ka account number kya hai?" = What is your account number?
+"Koi aur madad chahiye?" = Do you need any other assistance?
+"Hamare system mein check karta hoon" = Let me check in our system
+"Main aap ko call back karta hoon" = I will call you back
+"Qeemat portal pe dekh saktay hain" = The price can be viewed on the portal
+
+Handling regional language requests: Some retailers in specific areas of Rawalpindi and surrounding districts may prefer Punjabi or Potohari. Agents should acknowledge warmly if they detect a Punjabi-speaking customer: "Punjabi mein baat kar saktay hain — koi masla nahi." While formal system documentation remains in Urdu and English, conversational Punjabi responsiveness is a significant relationship-builder in the Rawalpindi market.
+
+Q: How should the chatbot handle a customer who writes to it in Roman Urdu (Urdu written in English letters)?
+A: Roman Urdu (e.g., "mujhe Reynolds pen chahiye, kitna rate hai?") is the most common written form of Urdu in WhatsApp and SMS communication. The chatbot must be able to understand and respond in Roman Urdu for WhatsApp-based interactions. Response in Roman Urdu: "Reynolds 045 ball pen ki wholesale rate PKR 12-15 per piece hai, 50 pieces ke box mein. Aap order karna chahte hain?" This matches the communication style of the majority of retail customers who use WhatsApp for order inquiries.
+
+Q: What should an agent do if they are not fluent enough in Urdu to handle a complex complaint?
+A: Never attempt to handle a complex complaint in a language you are not fully fluent in — misunderstanding in a complaint situation makes the problem significantly worse. If an agent is not fluent in Urdu for a complex interaction, they should acknowledge warmly and transfer to a Urdu-fluent colleague: "Ap ki poori tarah madad karne ke liye, main aap ko Urdu mein bilkul comfortable agent se connect karta hoon." (To assist you fully, I am connecting you with an agent who is completely comfortable in Urdu.) A brief hold is far better than a misunderstood conversation.
+
+Q: How should English product names (brands) be handled in Urdu conversations?
+A: Brand names are always used in their English form in both Urdu and English conversations. No one translates "Faber-Castell" or "Pilot" into Urdu. Technical product descriptors like "GSM" (for paper weight), "MOQ", and product specifications are also used in their English forms in both languages. The language switch applies to conversational connecting language (greetings, explanations, questions) while technical and brand terminology remains in English throughout.

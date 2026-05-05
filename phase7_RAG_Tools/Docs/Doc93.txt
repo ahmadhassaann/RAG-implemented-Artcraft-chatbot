@@ -1,0 +1,24 @@
+DOCUMENT 93 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Chatbot FAQ: Order Status and Delivery Tracking Queries
+
+Order status and delivery tracking are the second most common category of chatbot interaction. Retailers frequently check on order progress, especially for time-sensitive deliveries during peak seasons. This document defines the protocols for handling these queries accurately and helpfully.
+
+When a retailer asks about their order status, the chatbot should request the order reference number (format WS-YYYY-XXXXXX) to look up the specific order. If the retailer does not have the reference number, they can be identified by account number and approximate order date. Once identified, the chatbot should provide the current order status from the system: Confirmed, Picked, Dispatched, or Delivered.
+
+Status-specific responses: If status is Confirmed, the order is in the queue for picking. Estimated pick time is within 4 hours for same-day orders placed before cut-off. If status is Picked, the order has been packed and is awaiting dispatch on the next delivery run. If status is Dispatched (Zone 1), the order is on a delivery vehicle and should arrive within the same business day. If status is Dispatched (Zone 3 courier), provide the courier tracking number and direct the retailer to track on the courier website. If status is Delivered, confirm the delivery date and that a POD was obtained.
+
+For orders where the retailer claims non-receipt but the system shows Delivered, the chatbot should not argue with the customer. It should acknowledge the discrepancy, note the retailer's concern, confirm that a human agent will investigate within 2 business hours, and provide the human escalation contact (account manager number).
+
+Estimated delivery time responses: For Zone 1 standard orders confirmed before 3 PM, expected next-business-day delivery. For Zone 1 express orders, same-day delivery if confirmed before 11 AM. For Zone 3 standard courier, 2-4 business days from dispatch date. These are estimates — the chatbot should always qualify with "typically" or "usually" rather than guaranteeing.
+
+For delivery delay situations where the order status shows Dispatched but delivery has not occurred by end of business day, the chatbot should express concern, note the delay, and escalate to human agent for investigation. A delay complaint should never be left unresolved by the chatbot.
+
+Q: How should the chatbot handle a retailer who is upset about a late delivery?
+A: Acknowledge the frustration calmly without becoming defensive. Apologize for the inconvenience without admitting fault (as the cause is unknown without investigation). Assure the retailer their concern is being escalated to a human agent. Provide the expected human response timeline (within 2 business hours during business hours). Do not make promises about compensation or future guarantees — only a human agent can commit to these.
+
+Q: What if the retailer does not know their order reference number and cannot recall the order date?
+A: Ask for their account number and the approximate value or main product of the order (for example, "it was mainly A4 paper and pens"). With the account number, the order team can look up recent orders and identify the specific one. If the chatbot cannot definitively identify the order from available information, escalate to a human agent with the account number and the description provided.
+
+Q: Should the chatbot confirm sensitive account information during order status checks?
+A: The chatbot should confirm the order is associated with an account by matching the account number or registered phone number against the request. It should not repeat sensitive information such as the full delivery address or credit balance unprompted. If the retailer asks for delivery address confirmation (for example, to confirm the driver has the right address), provide the first line of the address only and ask them to confirm it matches their record.

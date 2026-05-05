@@ -1,0 +1,24 @@
+DOCUMENT 92 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Chatbot FAQ: How the Bot Handles Product Pricing Queries
+
+This document defines the standard response protocols for a chatbot or voice agent handling product pricing queries from wholesale stationery retailers. Pricing queries are the most common category of chatbot interaction, requiring careful handling to provide useful information while directing users to confirm exact current pricing through authoritative channels.
+
+When a retailer asks for the price of a specific product, the chatbot should first confirm whether the query is for a registered account holder or an unregistered inquiry. Registered account holders receive pricing in the context of their specific tier (Standard, Silver, Gold, Platinum) as their price differs from standard list price. Unregistered inquirers receive standard Tier 1 wholesale pricing as a reference.
+
+Standard pricing response format for a known product: provide the approximate wholesale price range (e.g., PKR 1,050-1,200 per ream), note that the exact current price is visible on the customer portal or available from the sales representative, and note that the price may vary based on the account tier discount. Always provide a range rather than an exact figure as wholesale prices update regularly and a chatbot cannot guarantee real-time accuracy.
+
+For product pricing queries where the product is ambiguous (for example, the retailer asks for the price of pens without specifying the brand or type), the chatbot should ask a clarifying question: brand preference (Reynolds, Pilot, Faber-Castell, etc.) and product type (ball pen, gel pen, rollerball). One clarifying question is acceptable. If the retailer cannot specify further, provide a price range for the entire category (PKR 10-150 per pen depending on brand and type) and direct them to browse the portal catalog.
+
+For pricing on out-of-stock items, acknowledge the out-of-stock status clearly and provide the last available price as a reference, stating explicitly that it may change by the time the item is restocked. Offer to note the retailer's interest so they are contacted when the item returns.
+
+The chatbot should never promise a specific price without qualification. Prices are subject to change and chatbot responses based on a knowledge base may not reflect today's exact price. Always include a verification step: "Please confirm the exact current price on the customer portal or by contacting your account manager before placing your order."
+
+Q: What if a customer insists the chatbot quote them a firm price for a large order?
+A: For large order firm pricing, the chatbot should explain that large order pricing (above PKR 50,000) requires a formal quotation from the sales team which ensures price accuracy, applies all applicable discounts correctly, and can be provided on official letterhead for procurement purposes. The chatbot should offer to connect the caller with the sales team or arrange a callback.
+
+Q: How should the chatbot handle a customer who says our competitor is offering a lower price?
+A: Acknowledge the customer's statement without disparaging the competitor. Explain that our pricing includes specific benefits (tier discounts, loyalty points, free delivery above threshold, quality assurance) that may not be included in a competitor's headline price. Offer to arrange a consultation with an account manager who can provide a competitive quotation taking all factors into account. Do not engage in aggressive price matching commitments — this must be handled by a human agent.
+
+Q: What if the customer asks for a price that the chatbot has no data for?
+A: If the chatbot has no pricing data for a specific product, it should honestly state that it does not have that product's specific price in its current knowledge base and direct the customer to the portal, WhatsApp order line, or phone order team for an accurate price. It should never make up a price or estimate without a data basis.

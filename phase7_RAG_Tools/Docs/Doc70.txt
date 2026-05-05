@@ -1,0 +1,53 @@
+Document ID: Doc70
+Category: Ordering & Logistics
+Title: Third-Party Courier Integration & Courier Partner SLA
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+HSSM works with multiple courier partners to deliver across Pakistan. This document outlines the courier partner ecosystem, service level agreements (SLAs), and buyer rights in case of courier failures.
+
+Primary Courier Partners:
+
+1. TCS (The Courier Service)
+   - Coverage: Nationwide, including remote areas
+   - Services: Express (1–2 days), Economy (3–5 days), Air Freight
+   - Tracking: Full online tracking via TCS website + SMS alerts
+   - HSSM's SLA with TCS: 98% on-time delivery for Zone B–C
+
+2. Leopards Courier
+   - Coverage: Punjab-heavy; selected nationwide
+   - Services: Standard delivery (next-day in Zone B, 2–4 days Zone C)
+   - Tracking: SMS-based + online portal
+   - Used primarily for medium-weight parcels (2–15 kg)
+
+3. M&P (Movers & Packers Express)
+   - Coverage: Nationwide, strong in Karachi/Sindh
+   - Services: Standard and freight
+   - Used for Zone C (Karachi, Hyderabad, Multan) heavy shipments
+
+4. HSSM In-House Fleet (Zone A Only)
+   - 2 motorcycles + 1 pickup van operating within Rawalpindi/Islamabad
+   - Managed directly by HSSM dispatch team
+   - Real-time tracking via rider WhatsApp sharing
+
+Courier SLA Standards:
+| Zone       | Standard Delivery SLA | Express SLA |
+|------------|----------------------|-------------|
+| Zone A     | Same day / next day  | 4 hours     |
+| Zone B     | 1–2 business days    | Next day    |
+| Zone C     | 2–4 business days    | 1–2 days    |
+| Zone D     | 4–7 business days    | 2–4 days    |
+
+Courier Failure Compensation:
+If HSSM courier partner fails to deliver within SLA:
+1. HSSM investigates with courier (24-hour investigation window)
+2. If courier at fault: HSSM re-dispatches at no charge
+3. If courier loses parcel: HSSM replaces goods and claims from courier insurance
+4. HSSM maintains transit insurance on all shipments above PKR 5,000
+
+Buyer's Courier Account:
+Buyers who have their own TCS/Leopards corporate accounts may request HSSM to dispatch under their courier account. In this case:
+- Freight charges billed to buyer's courier account directly
+- HSSM no longer liable for courier performance post-handover
+- Tracking responsibility transfers to buyer

@@ -1,0 +1,24 @@
+DOCUMENT 95 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Chatbot FAQ: Returns, Refunds, and Replacements Process
+
+Returns, refunds, and replacement queries are among the most sensitive interactions a chatbot handles. Customers raising these concerns are often frustrated, and the chatbot must respond with empathy, clarity, and appropriate escalation readiness. This document defines the standard protocol for handling these queries.
+
+When a retailer contacts about a return, refund, or replacement, the chatbot should first identify the nature of the issue: (a) wrong item delivered — packing error by our warehouse, (b) damaged goods received — transit damage or manufacturer defect, (c) excess stock return — retailer has too much of an item, (d) out-of-date or expiring product — shelf life concern. Each category has a different resolution path and different timelines.
+
+For wrong item delivered: apologize for the error, confirm the issue will be investigated, explain that a replacement of the correct item will be dispatched as soon as the error is confirmed (typically within 1-2 business days), and note that collection of the wrongly delivered item will be arranged at no cost to the retailer. This is a clear fault on our side and the chatbot should be forthright about resolving it quickly.
+
+For damaged goods received: ask the retailer to send photographs of the damaged items to the claims contact (WhatsApp number). Confirm receipt of the claim. Explain that the investigation takes 1-3 business days and that replacement will be dispatched upon confirmation. Remind the retailer that claims must be submitted within 48 hours of delivery for standard processing.
+
+For excess stock return requests: confirm the return eligibility criteria (within 30 days, original packaging, not displayed, minimum PKR 500 per line item). If the item meets criteria, initiate a return request through the system and provide the RMA number. Explain the 10% restocking fee. Note that credit notes are issued, not cash refunds.
+
+For complaints about product quality (not damaged in transit but poor quality): acknowledge the concern, clarify that quality complaints follow the same process as manufacturer defect claims, and escalate to a human agent for investigation if the chatbot cannot resolve it through standard return protocol.
+
+Q: Can the chatbot approve a return on the spot?
+A: The chatbot can initiate a return request and provide a preliminary RMA number, but final approval is confirmed by the accounts and warehouse team within 2 business days after physical inspection of the goods (or photograph review for low-value items). The chatbot should not promise return approval until the human review is complete.
+
+Q: How should the chatbot handle a retailer who demands a cash refund?
+A: Explain clearly and empathetically that our policy provides credit notes rather than cash refunds for returns. If the retailer is insistent, acknowledge their preference and explain that exceptions to the credit note policy require management approval and should be discussed directly with the account manager or market management. Do not commit to a cash refund — escalate to human agent.
+
+Q: What if the retailer says they received damaged goods but it has been more than 48 hours?
+A: Acknowledge the late reporting without immediately rejecting the claim. Note that standard claims require 48-hour reporting but that late claims are reviewed on a case-by-case basis by management. Collect the claim details (invoice number, product description, damage description) and escalate to a human agent with a note that this is a late-reported claim requiring management review. Do not tell the retailer their claim is automatically rejected.

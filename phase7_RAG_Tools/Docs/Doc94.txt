@@ -1,0 +1,24 @@
+DOCUMENT 94 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Chatbot FAQ: Product Availability and Alternatives Handling
+
+Product availability queries require the chatbot to communicate stock status accurately, manage customer expectations appropriately, and proactively suggest alternatives to avoid lost sales. This document defines the standard protocols for these interactions.
+
+When asked if a specific product is in stock, the chatbot should check the current stock status from the integrated inventory system where available. If the integration is not real-time, the chatbot should provide the most recent stock status available and clearly qualify the response: "Based on our latest stock information, this item is currently [in stock / low stock / out of stock]. Please confirm with the order team for real-time availability before placing a large order."
+
+In-stock response format: "Yes, [product name] is currently in stock. The wholesale price is approximately PKR [range]. Would you like to place an order or would you like more information about this product?"
+
+Low stock response format: "Yes, [product name] is currently in stock but in limited quantity. We recommend ordering soon to secure your requirement. Available quantity may be less than 50 units. Please confirm exact availability with the order team before placing a large order."
+
+Out-of-stock response format: "Unfortunately, [product name] is currently out of stock. The estimated restock date is [date if known, otherwise 'not yet confirmed']. I can note your interest so you are notified when it arrives. Would you like me to do that? Also, may I suggest an alternative: [suggest specific alternative with brief comparison]?"
+
+Alternative suggestion guidelines: always suggest alternatives when an item is out of stock or when availability is uncertain. The alternative should be from the same product category, similar price range (within 20%), and comparable quality tier. For example, if Reynolds 045 blue is out of stock, suggest Pilot BPS-GP blue (slightly premium) or a local OEM brand (economy). Briefly explain the key difference: "The Pilot BPS-GP is a slightly premium alternative at PKR X wholesale — it has a smoother write and similar ink life."
+
+Q: How many alternatives should the chatbot suggest when an item is out of stock?
+A: One primary alternative is sufficient in most cases. Two alternatives can be offered if the products are very different in price or quality to give the customer a choice between economy and premium. More than two alternatives creates decision overload and reduces the likelihood of a sale. The primary alternative should be the one most likely to satisfy the customer's need based on the context of the original request.
+
+Q: What if the chatbot has no suitable alternative to suggest?
+A: If no suitable alternative exists, the chatbot should honestly acknowledge this rather than forcing an irrelevant suggestion. "I do not have a close alternative to suggest for this specific product. The item is expected back in stock by [date]. I can place a back-order for you to secure your allocation when it arrives, or I can connect you with our order team who may know of an alternative I am not aware of. Which would you prefer?"
+
+Q: Should the chatbot proactively mention alternative products even when the requested item is in stock?
+A: Generally no — if a product is in stock, the chatbot should not complicate the interaction by introducing alternatives unprompted. The exception is when the product is in Low Stock status, in which case the chatbot can briefly mention that a similar alternative is also available in full stock as a backup option. This proactive disclosure prevents the retailer from being caught without stock if they plan a larger order.

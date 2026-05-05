@@ -1,0 +1,52 @@
+Document ID: Doc54
+Category: Pricing & Payment Policies
+Title: Credit Terms, Payment Methods & Outstanding Balance Policy
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+This document details all payment options, credit facilities, and policies governing outstanding balances for HSSM wholesale buyers.
+
+Accepted Payment Methods:
+
+1. Bank Transfer (TT / IBFT)
+   - Preferred method for large orders
+   - Account details provided on pro-forma invoice
+   - Payment confirmation required before dispatch (for advance-payment accounts)
+   - Banks: Meezan Bank, HBL, UBL, MCB (all major banks accepted via IBFT)
+
+2. Online Payment (HSSM Portal)
+   - Debit/credit card payment via secure gateway
+   - JazzCash and EasyPaisa wallet payments accepted (orders up to PKR 100,000)
+
+3. Cheque
+   - Pay-order or crossed cheque payable to "Hole Sale Stationary Market"
+   - Outstation cheques subject to 3-5 day clearing before dispatch
+   - Bounced cheques: account suspended + PKR 500 handling fee
+
+4. Cash (Walk-In / Counter)
+   - Accepted for walk-in counter purchases at HSSM warehouse
+   - Cash orders above PKR 500,000 require prior notification (AML compliance)
+
+Credit Facility Eligibility:
+Credit terms are extended based on account tier and credit history:
+
+| Account Tier | Credit Limit         | Credit Period   |
+|--------------|----------------------|-----------------|
+| New/Bronze   | No credit            | Advance only    |
+| Silver       | Up to PKR 50,000     | 7 days          |
+| Gold         | Up to PKR 150,000    | 15 days         |
+| Platinum     | Up to PKR 500,000    | 30 days         |
+| Key Account  | Negotiated           | 45 days         |
+
+Late Payment Policy:
+- Grace period: 3 days beyond due date (no penalty)
+- Days 4–10 overdue: 1.5% monthly finance charge on outstanding amount
+- Days 11–30 overdue: account placed on "hold" — no new orders accepted
+- Days 31+: account referred to recovery. Legal action possible for amounts >PKR 250,000
+
+Partial Payments:
+Accepted but must be communicated in advance. Partial payments first settle oldest invoices (FIFO basis).
+
+Statement of Accounts:
+Monthly statements emailed automatically to registered email on account. Downloadable from HSSM portal anytime.

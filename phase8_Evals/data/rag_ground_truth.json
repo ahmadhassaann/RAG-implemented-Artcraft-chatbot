@@ -1,0 +1,274 @@
+{
+  "rag_ground_truth": [
+    {
+      "query_id": "rag_q_001",
+      "query": "What is your return policy?",
+      "relevant_doc_ids": ["doc_001", "doc_policy_001"],
+      "category": "policy"
+    },
+    {
+      "query_id": "rag_q_002",
+      "query": "Do you offer bulk discounts?",
+      "relevant_doc_ids": ["doc_pricing_001", "doc_pricing_002"],
+      "category": "pricing"
+    },
+    {
+      "query_id": "rag_q_003",
+      "query": "What types of paper do you stock?",
+      "relevant_doc_ids": ["doc_catalog_001", "doc_catalog_002"],
+      "category": "catalog"
+    },
+    {
+      "query_id": "rag_q_004",
+      "query": "How long does delivery take?",
+      "relevant_doc_ids": ["doc_shipping_001"],
+      "category": "logistics"
+    },
+    {
+      "query_id": "rag_q_005",
+      "query": "Do you provide wholesale accounts?",
+      "relevant_doc_ids": ["doc_wholesale_001", "doc_policy_002"],
+      "category": "business"
+    },
+    {
+      "query_id": "rag_q_006",
+      "query": "What is the minimum order quantity?",
+      "relevant_doc_ids": ["doc_pricing_001", "doc_wholesale_001"],
+      "category": "ordering"
+    },
+    {
+      "query_id": "rag_q_007",
+      "query": "Do you accept corporate purchase orders?",
+      "relevant_doc_ids": ["doc_wholesale_001", "doc_payment_001"],
+      "category": "business"
+    },
+    {
+      "query_id": "rag_q_008",
+      "query": "What payment methods do you accept?",
+      "relevant_doc_ids": ["doc_payment_001", "doc_payment_002"],
+      "category": "payment"
+    },
+    {
+      "query_id": "rag_q_009",
+      "query": "Can I get a quote for 500 pens?",
+      "relevant_doc_ids": ["doc_pricing_001", "doc_pricing_002"],
+      "category": "pricing"
+    },
+    {
+      "query_id": "rag_q_010",
+      "query": "What brands of stationery do you stock?",
+      "relevant_doc_ids": ["doc_catalog_001", "doc_brands_001"],
+      "category": "catalog"
+    },
+    {
+      "query_id": "rag_q_011",
+      "query": "Do you have GST-registered facilities?",
+      "relevant_doc_ids": ["doc_company_001", "doc_policy_003"],
+      "category": "compliance"
+    },
+    {
+      "query_id": "rag_q_012",
+      "query": "What is your lead time for custom orders?",
+      "relevant_doc_ids": ["doc_custom_001"],
+      "category": "custom_orders"
+    },
+    {
+      "query_id": "rag_q_013",
+      "query": "Do you offer drop-shipping?",
+      "relevant_doc_ids": ["doc_wholesale_001", "doc_logistics_001"],
+      "category": "business_models"
+    },
+    {
+      "query_id": "rag_q_014",
+      "query": "What is your cancellation policy?",
+      "relevant_doc_ids": ["doc_policy_001", "doc_policy_004"],
+      "category": "policy"
+    },
+    {
+      "query_id": "rag_q_015",
+      "query": "How do I track my order?",
+      "relevant_doc_ids": ["doc_shipping_001", "doc_shipping_002"],
+      "category": "logistics"
+    },
+    {
+      "query_id": "rag_q_016",
+      "query": "Do you have samples available?",
+      "relevant_doc_ids": ["doc_samples_001"],
+      "category": "samples"
+    },
+    {
+      "query_id": "rag_q_017",
+      "query": "What is the warranty on products?",
+      "relevant_doc_ids": ["doc_warranty_001"],
+      "category": "warranty"
+    },
+    {
+      "query_id": "rag_q_018",
+      "query": "Can I return items if damaged?",
+      "relevant_doc_ids": ["doc_policy_001", "doc_warranty_001"],
+      "category": "returns"
+    },
+    {
+      "query_id": "rag_q_019",
+      "query": "Do you offer credit terms for retailers?",
+      "relevant_doc_ids": ["doc_wholesale_001", "doc_payment_001"],
+      "category": "business"
+    },
+    {
+      "query_id": "rag_q_020",
+      "query": "What is the price range for budget pens?",
+      "relevant_doc_ids": ["doc_pricing_001"],
+      "category": "pricing"
+    },
+    {
+      "query_id": "rag_q_021",
+      "query": "Do you export internationally?",
+      "relevant_doc_ids": ["doc_logistics_001", "doc_company_001"],
+      "category": "international"
+    },
+    {
+      "query_id": "rag_q_022",
+      "query": "How often do you update inventory?",
+      "relevant_doc_ids": ["doc_inventory_001"],
+      "category": "inventory"
+    },
+    {
+      "query_id": "rag_q_023",
+      "query": "What office equipment do you stock?",
+      "relevant_doc_ids": ["doc_catalog_002", "doc_catalog_003"],
+      "category": "catalog"
+    },
+    {
+      "query_id": "rag_q_024",
+      "query": "Do you offer training or demos?",
+      "relevant_doc_ids": ["doc_services_001"],
+      "category": "services"
+    },
+    {
+      "query_id": "rag_q_025",
+      "query": "What is your environmental policy?",
+      "relevant_doc_ids": ["doc_sustainability_001"],
+      "category": "sustainability"
+    },
+    {
+      "query_id": "rag_q_026",
+      "query": "Do you have eco-friendly packaging options?",
+      "relevant_doc_ids": ["doc_sustainability_001", "doc_policy_003"],
+      "category": "sustainability"
+    },
+    {
+      "query_id": "rag_q_027",
+      "query": "Can you issue an itemized invoice for large orders?",
+      "relevant_doc_ids": ["doc_payment_001", "doc_wholesale_001"],
+      "category": "billing"
+    },
+    {
+      "query_id": "rag_q_028",
+      "query": "What happens if my shipment is delayed in transit?",
+      "relevant_doc_ids": ["doc_shipping_001", "doc_shipping_002"],
+      "category": "logistics"
+    },
+    {
+      "query_id": "rag_q_029",
+      "query": "Do you offer samples before a bulk purchase?",
+      "relevant_doc_ids": ["doc_samples_001"],
+      "category": "samples"
+    },
+    {
+      "query_id": "rag_q_030",
+      "query": "What should I do if my order arrives damaged?",
+      "relevant_doc_ids": ["doc_policy_001", "doc_warranty_001"],
+      "category": "returns"
+    },
+    {
+      "query_id": "rag_q_031",
+      "query": "Can you help me compare premium and budget stationery lines?",
+      "relevant_doc_ids": ["doc_catalog_001", "doc_pricing_001", "doc_catalog_003"],
+      "category": "catalog"
+    },
+    {
+      "query_id": "rag_q_032",
+      "query": "Do you support recurring monthly office supply orders?",
+      "relevant_doc_ids": ["doc_wholesale_001", "doc_services_001"],
+      "category": "business_models"
+    },
+    {
+      "query_id": "rag_q_033",
+      "query": "What is the minimum quantity for custom printed notebooks?",
+      "relevant_doc_ids": ["doc_custom_001", "doc_pricing_001"],
+      "category": "custom_orders"
+    },
+    {
+      "query_id": "rag_q_034",
+      "query": "Do you ship internationally and how long does it take?",
+      "relevant_doc_ids": ["doc_logistics_001", "doc_shipping_001", "doc_company_001"],
+      "category": "international"
+    },
+    {
+      "query_id": "rag_q_035",
+      "query": "What is your policy for returns on opened items?",
+      "relevant_doc_ids": ["doc_policy_004", "doc_policy_001"],
+      "category": "policy"
+    },
+    {
+      "query_id": "rag_q_036",
+      "query": "Can I reorder the same pens every month automatically?",
+      "relevant_doc_ids": ["doc_wholesale_001", "doc_services_001"],
+      "category": "ordering"
+    },
+    {
+      "query_id": "rag_q_037",
+      "query": "How do you handle wholesale accounts for schools?",
+      "relevant_doc_ids": ["doc_wholesale_001", "doc_company_001"],
+      "category": "business"
+    },
+    {
+      "query_id": "rag_q_038",
+      "query": "What office products are best for a new startup?",
+      "relevant_doc_ids": ["doc_catalog_002", "doc_catalog_003"],
+      "category": "catalog"
+    },
+    {
+      "query_id": "rag_q_039",
+      "query": "Do you have stock updates for high-demand items?",
+      "relevant_doc_ids": ["doc_inventory_001", "doc_catalog_001"],
+      "category": "inventory"
+    },
+    {
+      "query_id": "rag_q_040",
+      "query": "Can you explain credit terms for retail partners?",
+      "relevant_doc_ids": ["doc_payment_001", "doc_wholesale_001"],
+      "category": "payment"
+    },
+    {
+      "query_id": "rag_q_041",
+      "query": "Do you offer order tracking notifications by email?",
+      "relevant_doc_ids": ["doc_shipping_002", "doc_payment_002"],
+      "category": "logistics"
+    },
+    {
+      "query_id": "rag_q_042",
+      "query": "What sustainability certifications do your suppliers have?",
+      "relevant_doc_ids": ["doc_sustainability_001", "doc_company_001"],
+      "category": "sustainability"
+    },
+    {
+      "query_id": "rag_q_043",
+      "query": "Can you help me find pen bundles for school promotions?",
+      "relevant_doc_ids": ["doc_catalog_001", "doc_pricing_002"],
+      "category": "pricing"
+    },
+    {
+      "query_id": "rag_q_044",
+      "query": "How do custom order lead times change for larger quantities?",
+      "relevant_doc_ids": ["doc_custom_001", "doc_shipping_001"],
+      "category": "custom_orders"
+    },
+    {
+      "query_id": "rag_q_045",
+      "query": "Do you provide demos for office supply bundles?",
+      "relevant_doc_ids": ["doc_services_001"],
+      "category": "services"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+DOCUMENT 99 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Handling Complaints About Delayed Deliveries: Agent Response Guide
+
+Delayed delivery complaints are among the most emotionally charged interactions an agent handles because a delayed delivery directly affects a retailer's ability to serve their own customers. The agent's response must balance empathy, accurate information, and decisive action to restore confidence quickly. This document provides protocols and sample responses for handling delayed delivery complaints effectively.
+
+Step 1 — Acknowledge immediately: Never begin with an explanation or excuse. Begin with acknowledgment of the problem and the retailer's experience. "Main samajh sakta hoon ke delivery late hona kitna mushkil hota hai, especially jab customers wait kar rahay hon." (I understand how difficult a late delivery can be, especially when your customers are waiting.) In English: "I understand how frustrating a delayed delivery is, especially when it affects your business. I'm sorry you're dealing with this."
+
+Step 2 — Gather facts: Ask for the order reference number and confirm the delivery details from the system. Check the delivery status, the assigned delivery vehicle or courier tracking, and whether there are any system notes about the delay. Do this efficiently — the retailer does not want lengthy investigation while they wait. Aim to have the order status visible within 60 seconds of the conversation starting.
+
+Step 3 — Provide a clear status update: "Aap ka order [status] hai. [Specific reason if known, e.g., delivery vehicle had a puncture / courier hub delay]. Expected delivery time ab [new estimated time] hai." Give a specific commitment, not a vague assurance. "Delivery kal subah tak ho jaye gi" is better than "jald delivery ho gi."
+
+Step 4 — Offer a solution: For Zone 1 delays, offer to prioritize the delivery on the next available vehicle run. For courier delays, offer to contact the courier on behalf of the retailer to escalate the specific consignment. For critical items that a retailer urgently needs, explore whether the retailer can self-collect from the market or whether a partial emergency delivery can be arranged for the most critical items.
+
+Step 5 — Document and escalate: Log the complaint against the order with time, nature of the issue, and the commitment made to the retailer. Flag for follow-up confirmation that delivery was completed as committed.
+
+Q: What should the agent do if they discover the delivery was never dispatched due to an internal error?
+A: Acknowledge the error honestly without over-explaining: "Main apology karta hoon — hamare record mein [internal issue] ki wajah se aap ka order dispatch nahi hua. Yeh hamaari galti hai aur main isko immediately resolve karta hoon." (I apologize — due to [internal issue], your order was not dispatched. This is our error and I am resolving it immediately.) Arrange same-day or priority-next-day dispatch. If the retailer requests compensation for the internal error, escalate to management — do not commit to compensation without authorization.
+
+Q: How should the agent handle a retailer who is extremely angry and using harsh language?
+A: Remain calm and professional regardless of the language used. Do not mirror the anger or respond defensively. "Main samajh sakta hoon aap kitne pareshan hain aur main chahta hoon ke yeh theek ho jaye jitni jaldi mumkin ho." (I understand how frustrated you are and I want to get this resolved as quickly as possible.) If the language becomes genuinely abusive, calmly state: "Main aap ki madad karna chahta hoon lekin respectful conversation mein better kar sakta hoon. Kya hum milkar yeh solve kar saktay hain?" After two warnings, escalate to a senior agent.
+
+Q: Should the agent offer a discount or credit for the delivery delay without authorization?
+A: No. Never offer financial compensation (credit, discount, free delivery) for delivery delays without explicit management authorization. You can acknowledge the inconvenience and assure the retailer that their experience will be reviewed for any appropriate consideration, but do not commit to a specific compensation. If the retailer specifically demands compensation, note the demand, escalate to management, and inform the retailer that management will contact them within [time frame].

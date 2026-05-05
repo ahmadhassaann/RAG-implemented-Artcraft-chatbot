@@ -1,0 +1,62 @@
+Document ID: Doc74
+Category: Customer Account Management
+Title: Customer Portal User Guide — Features & Navigation
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+The HSSM Customer Portal (portal.hssm.pk) is the primary digital interface for buyers to manage their accounts, place orders, track shipments, and access financial documents. This guide explains all portal features.
+
+Portal Access:
+URL: portal.hssm.pk
+Login: HSSM Account ID + Password (set during onboarding)
+Mobile: Portal is mobile-responsive (works on smartphones and tablets)
+App: HSSM mobile app available on Android (Google Play) — iOS coming soon
+
+Dashboard Overview:
+Upon login, the dashboard shows:
+- Current account tier and credit status
+- Outstanding credit balance and due dates
+- Recent order status summary (last 5 orders)
+- Quick reorder buttons for top 5 most-purchased SKUs
+- Promotional banner for current HSSM offers
+- Low-stock alerts for items in buyer's "Saved Products" list
+
+Key Portal Features:
+
+1. Product Catalog & Search
+   - Browse all 2,400+ SKUs by category
+   - Search by product name, brand, or SKU code
+   - Real-time stock status (In Stock / Low Stock / Backorder)
+   - Prices shown at buyer's applicable tier and slab level
+
+2. Order Placement
+   - Add items to cart, set quantities, apply promo codes
+   - Multiple shipping addresses saved
+   - Order notes field for special instructions
+   - Choose payment method at checkout
+
+3. Order Management
+   - View all orders (current, past, pending)
+   - Download invoices and delivery challans (PDF)
+   - Track shipment in real-time
+   - Request return / dispute for specific orders
+
+4. Financial Center
+   - Outstanding invoices with due dates
+   - Payment history
+   - Credit note balance
+   - Download monthly account statement
+
+5. Product Lists & Templates
+   - Save custom product lists for recurring orders
+   - One-click reorder from saved list
+   - Share product list with colleagues (multi-user accounts)
+
+6. Account Settings
+   - Update contact details, delivery addresses, notification preferences
+   - Add/remove authorized users (for company accounts)
+   - Manage KYC document uploads
+
+Password Reset & Access Issues:
+Click "Forgot Password" on login page. OTP sent to registered mobile. For lockout or major access issues: support@hssm.pk

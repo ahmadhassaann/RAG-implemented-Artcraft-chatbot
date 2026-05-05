@@ -1,0 +1,37 @@
+Document ID: Doc81
+Category: Inventory & Stock
+Title: Inventory Management Overview — HSSM Stock Control Framework
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+Hole Sale Stationary Market manages a live inventory of 2,400+ active SKUs across stationery, printing supplies, tech accessories, and office equipment. Effective inventory management ensures product availability, minimizes overstock waste, and supports consistent wholesale supply to small business buyers. This document outlines the overall stock control framework used by HSSM.
+
+Inventory Classification System:
+HSSM categorizes all SKUs using an ABC-XYZ matrix to prioritize stock attention:
+
+ABC Classification (by revenue contribution):
+- Class A: Top 20% of SKUs contributing ~70% of revenue. Examples: A4 paper, black toner, ballpoint pens, A4 lamination pouches. Reviewed weekly. Safety stock always maintained.
+- Class B: Next 30% of SKUs contributing ~20% of revenue. Examples: scientific calculators, binding machines, specialty folders. Reviewed bi-weekly.
+- Class C: Remaining 50% of SKUs contributing ~10% of revenue. Examples: specialty inks, niche tech accessories, decorative items. Reviewed monthly. Stocked on demand or low buffer.
+
+XYZ Classification (by demand predictability):
+- X Items: Consistent, stable demand. Easy to forecast. Maintain steady reorder cycles.
+- Y Items: Seasonal or variable demand. Requires seasonal planning.
+- Z Items: Irregular, unpredictable demand. Ordered reactively or on backorder.
+
+Combined Application:
+- AX items (high revenue, stable demand): maximum stock priority — never allowed to go out of stock
+- CZ items (low revenue, erratic demand): minimal buffer stock — fulfill on demand or backorder
+
+Reorder Point (ROP) Calculation:
+ROP = (Average Daily Demand × Lead Time in Days) + Safety Stock
+Safety stock accounts for demand spikes and supplier delays.
+
+Inventory Review Cycles:
+- Perpetual inventory: real-time tracking via HSSM warehouse management system (WMS)
+- Cycle count: 10% of SKUs physically counted each week (full inventory counted monthly)
+- Annual physical stocktake: every July (aligned with financial year)
+
+Stock Accuracy Target:
+HSSM targets 98.5% inventory accuracy. Discrepancies above 1.5% trigger an immediate root cause analysis.

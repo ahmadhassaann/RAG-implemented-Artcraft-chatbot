@@ -1,0 +1,26 @@
+DOCUMENT 98 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Common MOQ Misunderstandings: Retailer Clarification Guide
+
+Minimum Order Quantity (MOQ) policies are frequently misunderstood by retailers, particularly new account holders. Misunderstandings lead to rejected orders, frustrated customers, and wasted time for the order processing team. This document addresses the most common MOQ misconceptions and provides clear, chatbot-ready clarifications for each.
+
+Misconception 1: "The MOQ applies to my entire order, not individual items." Clarification: MOQ applies per SKU (individual product variant). Each distinct color, size, or model has its own MOQ. If you want Reynolds 045 in both blue and black, the MOQ applies to each color separately (e.g., 50 blue AND 50 black), not to the combined total. The minimum order value (PKR 2,000) is the only order-level minimum that considers the total order.
+
+Misconception 2: "If I need just 5 pens, I cannot order." Clarification: The minimum order value (PKR 2,000) can be reached with a variety of items. You do not have to order any single item in MOQ quantity if you are ordering a broader basket. However, any individual line item you include must meet its MOQ. If you need 5 pens but the MOQ is 12, you must order at least 12 to include pens in your order.
+
+Misconception 3: "Premium brand pens have the same MOQ as economy brands." Clarification: Premium brands (Pilot, Uni-Ball, Staedtler) have a lower MOQ of 6 pieces per model compared to 12-50 pieces for economy brands. This reflects the higher per-unit value and the more selective buying pattern typical of premium product purchasing.
+
+Misconception 4: "Once I reach Silver or Gold tier, MOQs go away." Clarification: Account tier affects pricing, not MOQ requirements. MOQs apply equally to all account tiers. The benefit of higher tiers is better pricing on the quantities you order, not the ability to order below MOQ.
+
+Misconception 5: "A mixed order of different colors counts as one product for MOQ." Clarification: For most products, different colors are treated as separate SKUs each requiring their own MOQ. An exception is where a product is sold as a mixed-color pack (for example, a mixed-color box of 50 pens already assembled). In that case, the mixed pack is the SKU and has its own single MOQ. Check the portal product listing — if it shows separate SKUs per color, each needs its own MOQ.
+
+Misconception 6: "I can order below MOQ if I pay full advance payment." Clarification: Payment method (advance vs. credit) does not affect MOQ requirements. MOQ applies regardless of payment method. The MOQ exception for new retailers in their first 30 days allows up to 5 below-MOQ line items regardless of payment method.
+
+Q: How does the chatbot explain MOQ when a customer's order is rejected for below-MOQ quantities?
+A: "Your order includes [item name] at [quantity] pieces, which is below our minimum of [MOQ] pieces for this item. You can: (1) increase the quantity to [MOQ] pieces, (2) remove this item from the order, or (3) substitute with a similar item that meets your quantity. Which would you prefer?" Always present options rather than simply rejecting.
+
+Q: What is the best way to explain MOQ to a brand new retailer who has never heard the term?
+A: Use simple language without jargon: "For each type of product, there is a smallest quantity you must order at once. For example, for blue Reynolds 045 pens, the smallest order is 50 pens at a time. This is because we are a wholesale supplier and our pricing is based on selling in larger quantities. If you need smaller amounts, you can combine multiple products to reach the minimum order value of PKR 2,000 for the full order."
+
+Q: Is there ever a situation where the chatbot can approve a below-MOQ order?
+A: The chatbot cannot approve exceptions to MOQ policy. If a retailer believes they qualify for a MOQ exception (new retailer first 30 days, remote location, institutional buyer for a test purchase), the chatbot should acknowledge the exception possibility and escalate to a human agent for approval. MOQ exceptions require human judgment and account verification.

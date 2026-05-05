@@ -1,0 +1,57 @@
+Document ID: Doc89
+Category: Inventory & Stock
+Title: Supplier & Vendor Stock Replenishment Process
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+Maintaining optimal stock levels depends on a well-managed supplier replenishment process. This document describes how HSSM sources and replenishes inventory across its supplier network — from local manufacturers to international importers.
+
+HSSM Supplier Categories:
+
+1. Local Manufacturers / Distributors (Pakistan-Based)
+   - Examples: IK paper (A4 paper), local pen manufacturers (Dollar, Eagle), local notebook factories
+   - Lead time: 1–5 days for standard items
+   - Payment terms with suppliers: 7–30 days credit (negotiated)
+   - Order frequency: weekly or bi-weekly for fast movers
+
+2. National Distributors / Master Agents
+   - Official distributors of international brands in Pakistan
+   - Examples: Casio distributor for Pakistan, Epson official distributor, HP authorized distributor
+   - Lead time: 2–7 days
+   - Pricing: distributor price list + HSSM's volume negotiated rebate
+   - HSSM holds "Gold Buyer" status with several key distributors (better allocation priority)
+
+3. Direct Importers (HSSM Self-Import)
+   - HSSM directly imports select product lines from China, UAE, and regional suppliers
+   - Products: generic compatible cartridges, binding supplies, thermal printers, USB accessories
+   - Lead time: 15–45 days (sea freight) / 5–10 days (air freight)
+   - Import handled by HSSM's clearing agent; customs duties absorbed in landed cost
+
+Reorder Trigger System (Automated):
+HSSM WMS generates a daily reorder suggestion report:
+- When stock of any SKU falls below its Reorder Point (ROP), a Purchase Order draft is auto-generated
+- Procurement officer reviews and approves (or adjusts) within 2 hours
+- PO sent to supplier same day
+
+Reorder Point Formula (Reminder):
+ROP = (Average Daily Sales × Supplier Lead Time) + Safety Stock Days
+
+Example: A4 Paper
+- Average daily sales: 200 boxes/day
+- Supplier lead time: 2 days
+- Safety stock: 3 days
+- ROP = (200 × 2) + (200 × 3) = 400 + 600 = 1,000 boxes
+
+Emergency Replenishment:
+When a fast-moving SKU unexpectedly drops to zero (demand surge or delayed supplier delivery), HSSM activates emergency replenishment:
+- Local suppliers: same-day emergency PO with premium delivery
+- Import items: air freight escalation from supplier (additional cost absorbed by HSSM for Class A items)
+- Affected buyers notified immediately with estimated restock date
+
+Supplier Performance Tracking:
+HSSM tracks all suppliers on:
+- On-time delivery rate (target: 95%+)
+- Quality reject rate (target: <2%)
+- Fill rate (% of ordered quantity delivered)
+Suppliers below performance thresholds are placed on corrective action plans. Repeated failures trigger supplier replacement.

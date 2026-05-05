@@ -1,0 +1,73 @@
+DOCUMENT 109 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Product Knowledge Quiz Bank: Training Questions for New Agents
+
+This document provides a bank of product knowledge questions and answers for training new customer service agents, both human and AI-based. Agents must be able to answer these questions accurately to provide reliable service. This quiz bank covers the most commonly asked product questions and tests knowledge of pricing ranges, product specifications, and appropriate recommendations.
+
+SECTION A — Writing Instruments (10 Questions):
+Q1: What is the wholesale price range for Reynolds 045 ball pens per piece in a 50-piece box?
+A1: PKR 12-15 per piece (PKR 600-750 per box of 50).
+
+Q2: What is the difference between the Casio FX-82MS and FX-991ES Plus?
+A2: FX-82MS is the standard scientific calculator (permitted in BISE exams), wholesaling at PKR 800-1,000. FX-991ES Plus is advanced with natural display and equation solving, wholesaling at PKR 1,800-2,200. The 991ES Plus is not permitted in some board examinations.
+
+Q3: A customer wants a pen for their 8-year-old child for school. What do you recommend?
+A3: A Reynolds 045 or Jiffy ball pen in blue, which is safe, affordable (PKR 6-8 retail), and familiar to teachers. Avoid gel pens or roller pens for young children as they require more controlled pressure.
+
+Q4: What is the MOQ for Pilot G2 gel pens?
+A4: 12 pieces per color.
+
+Q5: A customer asks for Stabilo highlighters in bulk for a school of 200 students. What information do you need?
+A5: Which colors (yellow is most common for class use), whether economy or Stabilo brand is required, and whether the school has a budget range. Offer Stabilo 10-box (PKR 50-65 wholesale each) or economy alternative at PKR 15-22.
+
+Q6: What is the retail price range for a Faber-Castell 12-colour pencil set?
+A6: PKR 300-350 retail.
+
+Q7: A customer wants whiteboard markers for 10 classrooms. How many should they order?
+A7: Typically 4 colors per classroom (black, blue, red, green) × 10 classrooms = 40 markers minimum. Recommend 2 boxes (20 per box) of Dong-A mixed color at PKR 370-480 per box.
+
+Q8: What is the wholesale price of Artline 70 permanent markers per piece?
+A8: PKR 50-65 per piece in boxes of 12.
+
+Q9: What correction product is recommended for a busy office where multiple staff share stationery?
+A9: Correction tape (Tipp-Ex or economy brand) at PKR 40-55 wholesale — it is clean, fast, and does not dry out like correction fluid when shared among multiple users.
+
+Q10: A customer asks for pens that can write on glossy laminated paper. What do you recommend?
+A10: Artline or Dong-A permanent markers (fine tip) or Stazon pigment-based ink pads with rubber stamps. Standard ball pens and gel pens do not write reliably on non-porous laminated surfaces.
+
+SECTION B — Paper and Filing (10 Questions):
+Q11: What is the difference between 75 GSM and 80 GSM A4 paper?
+A11: 75 GSM is thinner and more economical (PKR 1,050-1,200 per ream), adequate for standard laser and inkjet printing. 80 GSM is thicker with better opacity and print quality (PKR 1,200-1,400 per ream), recommended for double-sided printing and professional documents.
+
+Q12: A retailer asks what the minimum order is for A4 paper. What do you say?
+A12: There is no single-ream MOQ restriction beyond the PKR 2,000 minimum order value. Discounts apply from 10 boxes (5 reams each). Single-ream orders are available but carry standard delivery charges if below free delivery threshold.
+
+Q13: What is the wholesale price of an A4 lever arch file (75mm)?
+A13: PKR 150-200 per piece.
+
+Q14: A customer needs to store 3,000 pages of documents. What filing solution do you recommend?
+A14: Archive boxes (A4 standard, holds 1,500-2,000 pages each) — they would need 2 boxes at PKR 120-160 each wholesale. Alternatively, 2 lever arch files (100mm wide, each holds ~800 pages) at PKR 180-240 each for easier access.
+
+Q15: What is the difference between a Manila folder and an L-folder?
+A15: Manila folders are made from heavy kraft paper for long-term document organization and filing cabinet use. L-folders are lightweight plastic for temporary document carrying and presentation purposes. Manila folders are for archiving; L-folders are for portability.
+
+Q16: A school needs 500 exercise books for Grade 5 students. What is the approximate wholesale cost?
+A16: 100-page single-ruled exercise books at PKR 25-35 each = PKR 12,500-17,500 total. Request institutional pricing through the account manager for orders above 200 books.
+
+Q17: What is the standard hole spacing for a 2-ring binder in Pakistan?
+A17: 80mm center-to-center between the two holes.
+
+Q18: How many A4 documents can a standard manila folder hold?
+A18: Approximately 50-80 sheets without an expansion gusset.
+
+Q19: What is the wholesale price of sticky notes (3x3 inch, economy, pack of 12)?
+A19: PKR 360-600 for a pack of 12 economy pads (PKR 30-50 per pad wholesale).
+
+Q20: A customer wants to create a color-coded filing system. What products do you recommend?
+A20: Colored manila folders (available in 5 colors) + colored lever arch files (black, red, blue, green) + colored index tab dividers (A-Z or 1-12 in color sets). The combination allows both external and internal color coding.
+
+Q: How should a new agent use this quiz bank?
+A: New agents should study this quiz bank as part of their onboarding process and be able to answer all questions accurately before handling live customer interactions. The quiz bank should be reviewed monthly as pricing and product availability change. The product knowledge section forms part of the agent certification assessment conducted at the end of the 2-week onboarding period.
+
+Q: How often should the quiz bank be updated?
+A: The quiz bank should be reviewed and updated quarterly to reflect price changes, new product additions, and discontinued items. The team lead is responsible for updating the quiz bank after each quarterly price revision. Outdated pricing information in the quiz bank is a significant risk as agents may quote incorrect prices to customers.

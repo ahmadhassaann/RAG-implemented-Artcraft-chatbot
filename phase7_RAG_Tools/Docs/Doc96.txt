@@ -1,0 +1,38 @@
+DOCUMENT 96 OF 150
+CATEGORY: FAQs, Support, and Chatbot Knowledge Base
+TITLE: Voice Agent Script: Greeting, Order Taking, and Call Wrap-Up Templates
+
+This document provides word-for-word scripts for the voice agent handling inbound retailer calls. Scripts are provided for the three main call phases: greeting and authentication, order taking, and call wrap-up. Agents (human or AI voice) should follow these scripts as base templates, adapting tone naturally for the conversation while maintaining the key information points.
+
+GREETING AND AUTHENTICATION SCRIPT:
+"Assalam o Alaikum, aap ka Wholesale Stationery Market mein khush amdeed. Mera naam [agent name] hai. Aap ki kis tarah madad kar sakta hoon?"
+[If the caller responds in English, switch to English:]
+"Hello, welcome to Wholesale Stationery Market. My name is [agent name]. How may I help you today?"
+[After caller states their purpose, authenticate the account:]
+"Shukria. Apna account number ya CNIC ke aakhri 4 numbers bata saktay hain please?" [Thank you. Could you please provide your account number or last 4 digits of your CNIC?]
+[Upon verification:] "Shukriya verification ke liye, [Customer Name] sahib/ji. Main aap ki order mein madad karta hoon."
+
+ORDER TAKING SCRIPT:
+"Kya aap apni zarooriat bata saktay hain? Jo items chahiye hain unka naam, quantity, aur koi specific color ya size bata dein."
+[As items are mentioned, repeat back for confirmation:]
+"Theek hai, main note kar raha hoon: [item name], [quantity] pieces, [color if applicable]. Koi aur items?"
+[After all items collected:] "Main confirm karta hoon: [read back full order list]. Kya yeh sab theek hai?"
+[Confirm delivery/collection:] "Delivery chahiye ya market se khud uthana hai?" [Delivery needed or self-collection from market?]
+[For delivery:] "Delivery address confirm karein please — hamari records mein [address] hai, kya yeh sahi hai?"
+[Confirm payment:] "Payment advance mein karenge ya credit account pe lein ge?"
+[Close order:] "Aap ki order confirm ho gayi hai. Order number hai [WS-YYYY-XXXXXX]. Delivery kal subah tak expected hai. WhatsApp pe confirmation message aayega."
+
+CALL WRAP-UP SCRIPT:
+"Koi aur madad kar sakta hoon aaj?"
+[If no:] "Bahut shukriya. Allah Hafiz."
+[If yes:] [Handle additional queries before wrap-up.]
+"Hamara khayal rakhein. Koi bhi zaroorat ho to please call ya WhatsApp karein. Allah Hafiz."
+
+Q: Should the voice agent switch between Urdu and English based on the caller's preference?
+A: Yes. Language matching is an important service quality element. Start in Urdu as the default language for the Islamabad-Rawalpindi market. If the caller responds in English, switch fully to English. If the caller uses a mix, match their predominant language. The scripts above are provided in both languages for this purpose. Never insist on one language — customer comfort is the priority.
+
+Q: How should the voice agent handle a caller who cannot remember their account number?
+A: Try the following alternative identifiers in order: registered phone number, shop name, and CNIC last 4 digits. If none of these successfully retrieve the account within 2-3 attempts, take the caller's contact number and offer a callback from the account team who can retrieve the account using additional verification methods. Do not refuse service or leave the caller without a resolution path.
+
+Q: How should the voice agent handle background noise or a poor connection on the call?
+A: If background noise is making communication difficult, politely ask the caller if they can move to a quieter location: "Maafi chahta hoon, line thori noisy hai. Kya aap thodi quiet jagah ja saktay hain?" If the connection is too poor for voice communication, suggest an alternative: "Connection thori weak lag rahi hai — kya aap WhatsApp pe order bhej saktay hain? Hum foran process kar denge." Always offer an alternative channel rather than simply disconnecting.

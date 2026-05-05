@@ -1,0 +1,62 @@
+DOCUMENT 124 OF 150
+CATEGORY: Advanced Product Knowledge — Geometry Sets and Mathematical Instruments
+TITLE: Complete Geometry Sets, Mathematical Drawing Instruments, and Technical Drawing Supplies Guide
+
+Geometry sets and mathematical drawing instruments are essential school and professional supplies purchased in significant quantities before school enrollment periods. Understanding the product range, quality tiers, component specifications, and usage requirements allows retailers to serve students, teachers, and engineering professionals effectively.
+
+SCHOOL GEOMETRY SETS
+
+The standard school geometry set contains instruments required for mathematics courses from Grade 6 onward in Pakistan's curriculum. A complete standard set includes: a compass (for drawing circles and arcs), a divider (for measuring and transferring distances), two set squares (45-degree and 30/60-degree triangles), a protractor (180-degree semicircular for measuring angles), a ruler (usually 15cm), and sometimes a pencil or mechanical pencil. Sets are packaged in a tin or plastic case.
+
+Quality Tier 1 — Economy Sets (PKR 80-150 retail): Plastic body compass with a loose pivot point, lightweight plastic set squares that may warp over time, and a basic pressed-tin case. Adequate for a single school year. Popular with parents buying the minimum requirement. These sets wholesale at PKR 50-90. Brands include local OEM and generic Chinese production.
+
+Quality Tier 2 — Mid-Range Sets (PKR 180-300 retail): Metal body compass with a threaded pivot and interchangeable lead insert, precision-molded acrylic set squares (clear with measurement markings), and a sturdy metal or hard-plastic case. Last 3-5 years with normal use. The most recommended tier for school use — provides accurate geometry at an affordable price. Wholesale at PKR 110-180. Brands include Linex, Maped, and mid-range Chinese imports.
+
+Quality Tier 3 — Premium Sets (PKR 350-600 retail): Professional-grade metal compass with a needle point, micrometer screw for precise radius adjustment, beam compass attachment for large circles, bow compass for small precise circles, technical pen adaptor for ink drawing, and a full-sized velvet-lined case. Used by FSc (Pre-Engineering), architecture students, and professional technical draftsmen. Wholesale at PKR 220-380. Brands include Staedtler Mars, Rotring, and Faber-Castell.
+
+COMPASS SPECIFICATIONS IN DETAIL
+
+The compass is the most important and most failure-prone instrument in a geometry set. Understanding compass specifications helps retailers advise on appropriate choices:
+
+Pivot friction: A good compass maintains its set radius without slipping during drawing. Economy compasses with loose riveted pivots slip gradually during circular strokes, producing oval shapes instead of circles. Mid-range threaded pivots allow precise setting and hold position reliably.
+
+Needle point quality: The needle point that anchors the compass on paper should be sharp, hardened steel. Economy sets use soft metal needles that blunt quickly and slip on smooth paper, damaging the paper surface and producing inaccurate circles.
+
+Lead insert mechanism: Mid to premium compasses accept standard 2mm drafting leads or mechanical pencil leads in a collet chuck mechanism. Economy compasses use a fixed, unreplaceable lead that shortens with sharpening until the compass becomes too short to use effectively.
+
+Maximum radius: Standard school compasses draw circles up to 15cm radius. Beam compasses (a separate instrument) extend this to 30-60cm for large technical drawings. Students who need to draw large circles need to know that a standard compass cannot be extended beyond its designed maximum without losing accuracy.
+
+PROFESSIONAL DRAFTING INSTRUMENTS
+
+Technical Drawing Pens (Rapidograph/Technical Pens): For professional-quality line work in technical drawing, technical pens with precise tubular nibs are used instead of pencils. The nib diameter determines line width — standard line widths used in technical drawing are 0.1mm, 0.2mm, 0.3mm, 0.5mm, 0.7mm, and 1.0mm. Rotring Isograph technical pens are the professional standard. The complete set of 7 standard line widths (0.1 to 1.0mm) wholesales at PKR 8,000-12,000. Staedtler Mars Matic pens are a more affordable alternative at PKR 5,000-8,000 for a set.
+
+Ruling Pens: Traditional adjustable-width ruling pens (for ink ruling with precise line widths) are still used in calligraphy and traditional technical drawing. Ruling pens wholesale at PKR 200-400 per piece.
+
+T-Squares and Drawing Boards: T-squares for parallel line drawing (used on a drawing board) wholesale at PKR 150-300 for 60cm length and PKR 250-400 for 90cm. Drawing boards (A2 and A1 size, smooth melamine surface) wholesale at PKR 800-2,000 depending on size and quality.
+
+Adjustable Set Squares: Adjustable set squares (with a protractor head allowing angle settings from 0-90 degrees) are used in architecture and technical drawing for drawing lines at any specified angle. Wholesale at PKR 300-500 per piece.
+
+Parallel Rule: A ruler that maintains parallel position as it slides across the drawing board, used in nautical charting, architectural drawing, and engineering. Wholesale at PKR 400-700 for 45cm rolling parallel rule.
+
+CALCULATORS FOR MATHEMATICS AND ENGINEERING
+
+Beyond the standard scientific calculator, several specialty calculators serve specific technical user needs:
+
+Casio FX-82MS: The standard Pakistani school scientific calculator. 240 functions, 2-line display. Essential for FSc and O/A-level mathematics. Wholesale PKR 800-1,000.
+
+Casio FX-991ES Plus II: 417 functions, natural textbook display, equation and matrix solving. The recommended upgrade for FSc Pre-Engineering and first-year university. Wholesale PKR 1,800-2,200.
+
+Casio FX-CG50: Color graphing calculator with 3D graphing, Python programming. Used in advanced mathematics and engineering courses at premium universities. Wholesale PKR 12,000-16,000.
+
+Casio FC-200V: Financial calculator for business mathematics, NPV/IRR calculations, depreciation. Used in MBA and business degree programs. Wholesale PKR 2,500-3,500.
+
+Texas Instruments TI-84 Plus: American graphing calculator popular at international schools and universities following US curriculum. Higher price point (wholesale PKR 20,000-28,000) but strong brand loyalty among international curriculum students.
+
+Q: A student says their FSc teacher requires them to have the Staedtler Mars drafting set but they cannot afford the PKR 400+ retail price. What alternatives do you suggest?
+A: The Linex or Maped mid-range sets at PKR 180-280 retail will meet the functional requirements of FSc technical drawing assignments. The key functional specifications to confirm are: metal-body compass with replaceable lead, clear acrylic set squares, and a full-size protractor. If the teacher specifies Staedtler by brand name (not just by quality tier), the student should confirm with the teacher whether a comparable quality alternative brand is acceptable — in most cases, it is the instrument quality and accuracy that matters, not the specific brand. Only professional architects and engineers working in specialized environments genuinely require the Staedtler professional-grade instruments.
+
+Q: What is the most common geometry set complaint from school students and how do retailers address it?
+A: The most common complaint by far is "my compass keeps slipping and my circles come out as ovals." This is exclusively a problem with economy-tier compasses with loose riveted pivots. The resolution is to replace the economy set with a mid-range threaded pivot compass. Retailers should stock mid-range replacement compasses individually (not just in complete sets) so that students who already have the other instruments can replace just the compass. Individual mid-range metal compasses wholesale at PKR 80-120 and retail at PKR 150-200.
+
+Q: Do you supply drawing boards and T-squares for architecture students in Islamabad?
+A: Yes. We stock A2 drawing boards (594x420mm) and A1 boards (840x594mm) suitable for architecture and engineering technical drawing. T-squares in 60cm and 90cm lengths are stocked regularly. For Islamabad architecture students (primarily from NUST, UMT, and COMSATS architecture programs), demand peaks at the start of each semester in February and September. We recommend retailers near these universities pre-stock drawing boards and T-squares 2-3 weeks before semester starts to avoid stockout during peak demand.

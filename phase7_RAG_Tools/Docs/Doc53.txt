@@ -1,0 +1,44 @@
+Document ID: Doc53
+Category: Pricing & Payment Policies
+Title: GST, Sales Tax & Invoice Compliance Policy
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+This document explains how Goods & Services Tax (GST) and provincial sales tax are handled in HSSM transactions, how invoices are generated, and what documentation buyers should expect and retain.
+
+GST Registration Status:
+Hole Sale Stationary Market is a registered taxpayer under the Federal Board of Revenue (FBR), Pakistan. Our NTN and Sales Tax Registration Number are printed on all official invoices and available upon request.
+
+Sales Tax Applicability by Product:
+Pakistan's tax framework categorizes stationery and office goods differently. Key points:
+- Standard-rated items (18% GST): technology accessories (calculators, laminators, shredders, thermal printers, USB drives, binding machines)
+- Reduced-rate / exempt items: certain paper products, notebooks, pens (check current FBR schedule as rates update annually)
+- Zero-rated: items exported outside Pakistan (not applicable for standard domestic B2B sales)
+
+GST on Invoices:
+All HSSM invoices clearly show:
+1. Item description and SKU code
+2. Quantity and unit price (ex-GST)
+3. Applicable GST rate per line item
+4. GST amount per line item
+5. Total ex-GST value
+6. Total GST value
+7. Grand total (GST inclusive)
+
+For Registered Business Buyers (Input Tax Credit):
+If your business is also GST/Sales Tax registered, you may claim input tax credit on GST paid to HSSM. To do so:
+- Ensure your STRN is registered in your HSSM account profile
+- Request tax invoices (not cash memos) for all purchases
+- HSSM files STRS returns and your purchases will reflect on FBR IRIS portal
+
+For Unregistered Buyers:
+Unregistered buyers may purchase from HSSM but will not be able to claim input tax. Invoices are still provided for record keeping. Additional withholding tax may apply per Section 153 of Income Tax Ordinance 2001.
+
+Invoice Formats:
+- Standard Tax Invoice (for registered buyers)
+- Cash Memo / Delivery Challan (for unregistered/informal buyers)
+- Pro-Forma Invoice (for advance payment orders)
+
+Invoice Disputes:
+Invoice disputes must be raised within 7 days of invoice date. Contact: accounts@hssm.pk

@@ -1,0 +1,63 @@
+Document ID: Doc72
+Category: Customer Account Management
+Title: KYC (Know Your Customer) Documentation Requirements
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+HSSM follows KYC (Know Your Customer) protocols to verify the identity and legitimacy of all wholesale accounts. This protects both parties and ensures compliance with Pakistani AML regulations.
+
+Why KYC?
+- Prevents fraudulent account creation
+- Ensures wholesale pricing reaches genuine trade buyers
+- Required for extending credit facilities
+- Compliance with FBR documentation requirements for B2B invoicing
+- AML (Anti-Money Laundering) compliance for large transactions
+
+Standard KYC Documents Required (All Accounts):
+
+1. CNIC Copy (Owner / Authorized Signatory)
+   - Clear color copy (front and back)
+   - Must be valid (not expired)
+
+2. Business Address Proof
+   - Any ONE of the following:
+     a) Utility bill (electricity/gas) in business name or owner's name (within 3 months)
+     b) Property lease/rent agreement
+     c) Property ownership documents
+
+3. Business Registration (where applicable)
+   - Sole proprietor: CNIC is sufficient + business name declaration
+   - Partnership: Partnership deed
+   - Private Limited Company: Form A + Memorandum of Association + Certificate of Incorporation
+   - AOP (Association of Persons): Partnership deed or formation deed
+
+Additional Documents for Credit Account Activation:
+
+4. NTN Certificate (National Tax Number)
+   - From FBR — printout from IRIS portal acceptable
+
+5. STRN (Sales Tax Registration Number) — if registered
+   - Required for issuance of tax invoices and buyer's input tax claim
+
+6. Bank Account Verification
+   - Copy of cancelled cheque OR bank statement header page
+   - Required to verify banking details for refund processing
+
+7. Trade References (for credit above PKR 100,000)
+   - Contact details of 2 other suppliers with whom the buyer has active credit terms
+
+Government / Institution Accounts:
+Government departments and educational institutions under government are exempt from CNIC requirement — official letter on department letterhead with designation of authorized person suffices.
+
+Document Submission Methods:
+- Upload directly on HSSM portal (PDF/JPG, max 5MB per file)
+- Email to: kyc@hssm.pk
+- Physical submission at HSSM counter (copies made, originals returned)
+
+KYC Review Timeline:
+Standard: 1–2 business days
+Complex (company/AOP): 3–5 business days
+
+KYC Renewal:
+KYC documents are refreshed every 3 years or when account holder changes.

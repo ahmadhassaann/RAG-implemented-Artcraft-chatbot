@@ -1,0 +1,41 @@
+Document ID: Doc61
+Category: Ordering & Logistics
+Title: Delivery Zones, Coverage Areas & Lead Times
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+HSSM delivers to businesses across Pakistan through a combination of its own fleet, courier partners, and freight forwarders. This document defines delivery zones, estimated lead times, and coverage policies.
+
+Zone A — Same City (Rawalpindi / Islamabad Capital Region)
+- Coverage: All sectors/areas of Rawalpindi, Islamabad, Bahria Town, DHA, Gulberg
+- Delivery lead time: Same day (for orders placed before 11:00 AM) or next business day
+- Free delivery threshold: Orders above PKR 15,000
+- Below threshold: PKR 200 flat delivery charge
+- Delivery vehicle: HSSM in-house delivery van / motorcycle courier
+
+Zone B — Nearby Cities (Punjab)
+- Coverage: Lahore, Faisalabad, Gujranwala, Sialkot, Gujrat, Jhelum, Chakwal, Attock
+- Delivery lead time: 1–2 business days
+- Free delivery threshold: Orders above PKR 25,000
+- Below threshold: Freight charges apply (weight/volume based, see freight schedule)
+- Courier partner: TCS, Leopards, M&P
+
+Zone C — Major Cities Nationwide
+- Coverage: Karachi, Hyderabad, Multan, Peshawar, Quetta, Sukkur, Bahawalpur, Abbottabad
+- Delivery lead time: 2–4 business days
+- Free delivery threshold: Orders above PKR 50,000
+- Below threshold: Freight charges apply
+- Courier partner: TCS Road/Air, Trax, Blue Ex
+
+Zone D — Remote / Outstation Areas
+- Coverage: AJK, Gilgit-Baltistan, FATA districts, rural sindh, Balochistan interiors
+- Delivery lead time: 4–7 business days (subject to route availability)
+- No free delivery — full freight charges apply
+- Courier: TCS / road freight (bus parcel service where required)
+
+Delivery Working Days:
+Mon–Sat (excluding public holidays). No Sunday deliveries.
+
+Urgent Delivery:
+Same-day delivery outside Zone A available via express courier (air freight where applicable) — surcharge PKR 500–2,500 depending on destination and weight.

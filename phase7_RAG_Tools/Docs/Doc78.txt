@@ -1,0 +1,55 @@
+Document ID: Doc78
+Category: Customer Account Management
+Title: Account Suspension, Blacklisting & Reinstatement Policy
+
+HOLE SALE STATIONARY MARKET — INTERNAL RAG DOCUMENT
+
+Overview:
+HSSM reserves the right to suspend or close accounts that violate terms of trade. This document defines the conditions for suspension and blacklisting, and the path to reinstatement.
+
+Reasons for Account Suspension (Temporary):
+
+1. Overdue Payment (Most Common)
+   - Invoices more than 10 days past due date trigger automatic suspension
+   - New orders cannot be placed while account is on hold
+   - Account reactivated within 24 hours of payment receipt + any late fees
+
+2. Failed / Bounced Cheque
+   - Account suspended immediately upon notification of dishonored cheque
+   - PKR 500 penalty charged
+   - Cash payment required to clear outstanding + penalty before reinstatement
+
+3. Incomplete or Expired KYC
+   - Accounts with KYC documents not updated after HSSM request (30-day notice given)
+   - Ordering suspended until KYC updated
+
+4. Disputed Investigation Hold
+   - If HSSM suspects fraudulent order patterns or identity theft
+   - Account frozen pending security investigation
+   - Buyer informed and given opportunity to respond
+
+5. Account Inactivity
+   - Accounts with no purchase activity for 18 months placed on "dormant" status
+   - Dormant accounts require re-verification to reactivate
+
+Permanent Account Closure / Blacklisting:
+
+Reserved for serious violations:
+- Persistent late payment history (3+ suspensions within 12 months)
+- Fraudulent documentation provided during KYC
+- Disputed identity / unauthorized account use confirmed
+- Legal action threatened or pursued against HSSM
+- Resale of goods to competitors at prices undercutting HSSM policy (where contractually prohibited)
+
+Blacklisting Consequence:
+- All existing credit balances immediately due
+- Delivery of pending orders suspended
+- Account cannot be reopened in the future
+- Business owner/CNIC flagged in HSSM internal records
+
+Reinstatement Process (Suspended Accounts):
+1. Clear all outstanding payments + penalties
+2. Submit updated KYC if required
+3. Contact account manager or email: accounts@hssm.pk
+4. Reinstatement reviewed within 1–2 business days
+5. Account reactivated with "probationary" status (advance payment only for 3 months)
